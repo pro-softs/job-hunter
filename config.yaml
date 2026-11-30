@@ -13,6 +13,10 @@ min_score: 55
 # 4-7 keeps "4+", "5-8", "6+", "7+ years"; drops "2+", "3-5", "8+", "10-15".
 min_years_from: 4
 min_years_to: 7
+# Business Analyst / UAT roles: she would be moving into BA work, so allow
+# jobs whose minimum is lower.
+ba_min_years_from: 1
+ba_min_years_to: 7
 # Jobs that don't state any years of experience. false = leave them out.
 keep_unstated_experience: false
 
@@ -31,7 +35,7 @@ serpapi:              # Google Jobs India (covers Naukri, LinkedIn, Indeed India
     - "manual testing jobs in Bangalore"
     - "senior test engineer manual testing Bengaluru"
     - "QA lead manual testing Bangalore"
-    - "test lead functional testing Bengaluru"
+    - "IT business analyst insurance banking Bangalore"
     - "insurance domain testing jobs Bangalore"
     - "UAT tester banking fintech Bangalore"
     - "manual testing work from home | India"
@@ -43,27 +47,36 @@ serpapi:              # Google Jobs India (covers Naukri, LinkedIn, Indeed India
 
 # ---------------------------------------------------------------- Apify scrapers
 # Live results straight from Naukri and LinkedIn. Needs the APIFY_TOKEN secret.
-# Apify's free plan gives $5 of usage a month; these settings use about $3-4.
+# Apify's free plan gives $5 of usage a month; these settings use about $4-5.
+# If Apify reports the monthly limit is used up, lower max_per_search.
 apify:
+  # Each daily run only asks for jobs posted in the last few days, so results are
+  # fresh instead of the same top jobs from a longer window. Daily runs overlap a
+  # little, so a missed day is still covered.
+  fetch_days: 3
   naukri:
     actor: "quarra/naukri-jobs-scraper"
     location: "bangalore"
-    experience_years: 7        # Naukri's own filter: jobs whose range includes 7 years
-    max_per_search: 30
-    queries:                   # add "| remote" or "| india" to search elsewhere
+    max_per_search: 25
+    # Each line: search words | place (optional) | Naukri experience filter (optional, default 7)
+    queries:
       - "manual testing"
       - "manual test lead"
       - "qa lead manual testing"
       - "functional testing"
+      - "software test engineer"
       - "insurance domain testing"
       - "manual testing | remote"
+      - "it business analyst | bangalore | 3"
+      - "business analyst fintech | bangalore | 3"
   linkedin:
     actor: "curious_coder/linkedin-jobs-scraper"
     location: "Bengaluru, Karnataka, India"
-    max_per_search: 25
+    max_per_search: 20
     queries:
       - "manual testing"
       - "manual QA lead"
+      - "IT business analyst"
       - "manual QA | india"
 
 adzuna:
@@ -98,6 +111,9 @@ company_boards:
 # Title must look like a QA / testing role.
 title_must_match: '\b(qa|quality (analyst|assurance|engineer)|test(er|ing)?|uat|sdet)\b'
 # Titles to drop outright.
+# Business Analyst / UAT titles (scored with weights_ba below).
+ba_title_match: '\b(business analyst|it business analyst|business systems analyst|functional analyst|functional consultant|uat (lead|analyst|manager|coordinator)|qa ?/ ?ba|ba ?/ ?qa|product analyst)\b'
+ba_title_exclude: '\b(data analyst|financial analyst|business development|sales|marketing|hr|human resources|intern|fresher|trainee|director|head of|vp|salesforce|sap (fico|mm|sd|abap)|tableau|power bi)\b'
 title_exclude: '\b(intern|internship|fresher|trainee|junior|jr\.?|director|vp|head of|architect|performance|security|penetration|hardware|mechanical|manufacturing|quality control|qc inspector|quality inspector|supplier quality|food|pharma|clinical|data quality|automotive|embedded|validation engineer)\b'
 
 # Keyword weights. Matched in title + description (case-insensitive).
@@ -129,3 +145,22 @@ weights:
 
 # Email: sent only if SMTP_USER, SMTP_PASSWORD and EMAIL_TO are set.
 email_subject: "QA job matches"
+
+# Scoring for Business Analyst / UAT roles.
+weights_ba:
+  ba_core:
+    words: ["requirement", "requirements gathering", "user stor", "brd", "frd", "functional requirement", "use case", "gap analysis", "acceptance criteria", "process flow", "documentation"]
+    points: 4
+    cap: 24
+  her_fit:
+    words: ["uat", "user acceptance", "defect triage", "testing", "qa", "jira", "azure devops", "sql", "agile", "scrum", "stakeholder"]
+    points: 3
+    cap: 18
+  domain:
+    words: ["insurance", "policy", "claims", "fintech", "payments", "banking", "bfsi", "lending", "finance", "financial services", "e-commerce"]
+    points: 4
+    cap: 16
+  hard_requirements:      # penalty: things she doesn't have
+    words: ["mba", "chartered accountant", "cfa", "salesforce", "sap fico", "power bi", "tableau", "python"]
+    points: -6
+    cap: -18

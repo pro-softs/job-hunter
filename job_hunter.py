@@ -333,13 +333,18 @@ def apify_run(actor: str, run_input: dict, token: str) -> list[dict]:
 
 
 def naukri_url(query: str, cfg: dict) -> str:
-    """Build a Naukri search link with Naukri's own experience and freshness filters."""
+    """Build a Naukri search link with Naukri's own experience and freshness filters.
+
+    Query format: "search words | place | experience" (place and experience optional).
+    """
     c = cfg["apify"]["naukri"]
-    q, _, place = (s.strip() for s in query.partition("|"))
+    parts = [s.strip() for s in query.split("|")]
+    q = parts[0]
+    place = (parts[1] if len(parts) > 1 and parts[1] else c.get("location", "bangalore")).lower()
+    exp = parts[2] if len(parts) > 2 and parts[2] else c.get("experience_years", 7)
     slug = re.sub(r"[^a-z0-9]+", "-", q.lower()).strip("-")
-    place = (place or c.get("location", "bangalore")).lower()
     path = f"{slug}-jobs" if place in ("", "india", "remote") else f"{slug}-jobs-in-{re.sub(r'[^a-z0-9]+', '-', place)}"
-    params = {"experience": c.get("experience_years", 7), "jobAge": cfg["max_age_days"]}
+    params = {"experience": exp, "jobAge": cfg["apify"].get("fetch_days", cfg["max_age_days"])}
     if place == "remote" or "work from home" in q.lower():
         params["wfhType"] = 2
     return f"https://www.naukri.com/{path}?" + "&".join(f"{k}={v}" for k, v in params.items())
@@ -373,9 +378,10 @@ def src_naukri(cfg: dict) -> list[dict]:
 
 def linkedin_url(query: str, cfg: dict) -> str:
     c = cfg["apify"]["linkedin"]
-    q, _, place = (s.strip() for s in query.partition("|"))
+    parts = [s.strip() for s in query.split("|")]
+    q, place = parts[0], (parts[1] if len(parts) > 1 else "")
     params = {"keywords": q, "location": place or c.get("location", "Bengaluru, Karnataka, India"),
-              "f_TPR": f"r{int(cfg['max_age_days']) * 86400}", "f_E": "3,4", "sortBy": "DD"}
+              "f_TPR": f"r{int(cfg['apify'].get('fetch_days', cfg['max_age_days'])) * 86400}", "f_E": "3,4", "sortBy": "DD"}
     if place.lower() in ("india", "remote"):
         params["location"] = "India"
         params["f_WT"] = "2"
@@ -446,25 +452,29 @@ def location_ok(job: dict, cfg: dict) -> bool:
     return False
 
 
-def experience_ok(lo, hi, cfg: dict) -> bool:
-    """Keep a job only if its minimum required years is between min_years_from and min_years_to."""
+def experience_ok(lo, hi, cfg: dict, role: str = "QA") -> bool:
+    """Keep a job only if its minimum required years falls in the range for its role type."""
     if lo is None:
         return bool(cfg.get("keep_unstated_experience", False))
+    if role == "BA":
+        return cfg.get("ba_min_years_from", 1) <= lo <= cfg.get("ba_min_years_to", 7)
     return cfg["min_years_from"] <= lo <= cfg["min_years_to"]
 
 
-def score(job: dict, cfg: dict) -> tuple[int, list[str]]:
+def score(job: dict, cfg: dict, role: str = "QA") -> tuple[int, list[str]]:
     text = f"{job['title']} {job['title']} {job['description']}".lower()
     total, why = 40, []
-    for name, w in cfg["weights"].items():
-        hits = [word for word in w["words"] if re.search(r"(?<![a-z])" + re.escape(word) + r"(?![a-z])", text)]
+    weights = cfg["weights_ba"] if role == "BA" else cfg["weights"]
+    for name, w in weights.items():
+        hits = [word for word in w["words"]
+                if re.search(r"(?<![a-z])" + re.escape(word) + ("" if word.endswith(("stor",)) else r"(?![a-z])"), text)]
         if not hits:
             continue
         pts = len(hits) * w["points"]
         pts = max(pts, w["cap"]) if w["points"] < 0 else min(pts, w["cap"])
         total += pts
         why.append(f"{name} {pts:+d} ({', '.join(hits[:4])})")
-    if "manual" in job["title"].lower() or "functional" in job["title"].lower() or "uat" in job["title"].lower():
+    if role == "QA" and ("manual" in job["title"].lower() or "functional" in job["title"].lower() or "uat" in job["title"].lower()):
         total += 8
         why.append("manual in title +8")
     return max(0, min(100, total)), why
@@ -473,6 +483,8 @@ def score(job: dict, cfg: dict) -> tuple[int, list[str]]:
 def evaluate(jobs: list[dict], cfg: dict) -> list[dict]:
     must = re.compile(cfg["title_must_match"], re.I)
     excl = re.compile(cfg["title_exclude"], re.I)
+    ba_must = re.compile(cfg.get("ba_title_match", r"(?!x)x"), re.I)
+    ba_excl = re.compile(cfg.get("ba_title_exclude", r"(?!x)x"), re.I)
     kept, dropped = [], {}
 
     def drop(reason):
@@ -481,13 +493,19 @@ def evaluate(jobs: list[dict], cfg: dict) -> list[dict]:
     for j in jobs:
         if not j["title"] or not j["link"]:
             drop("no title/link"); continue
-        if not must.search(j["title"]):
-            drop("not a QA title"); continue
-        if excl.search(j["title"]):
-            drop("excluded title"); continue
-        t = j["title"].lower()
-        if re.search(r"automation|sdet", t) and not re.search(r"manual|functional|uat", t):
-            drop("automation-only title"); continue
+        if ba_must.search(j["title"]):
+            role = "BA"
+            if ba_excl.search(j["title"]):
+                drop("excluded title"); continue
+        elif must.search(j["title"]):
+            role = "QA"
+            if excl.search(j["title"]):
+                drop("excluded title"); continue
+            t = j["title"].lower()
+            if re.search(r"automation|sdet", t) and not re.search(r"manual|functional|uat", t):
+                drop("automation-only title"); continue
+        else:
+            drop("not a QA or BA title"); continue
         if j["age_days"] is None and not cfg.get("keep_unknown_dates", False):
             drop("no posting date"); continue
         if j["age_days"] is not None and j["age_days"] > cfg["max_age_days"]:
@@ -498,12 +516,12 @@ def evaluate(jobs: list[dict], cfg: dict) -> list[dict]:
             lo, hi = float(j["exp_lo"]), (float(j["exp_hi"]) if j.get("exp_hi") is not None else None)
         else:
             lo, hi = parse_experience(f"{j['title']} {j['description']}")
-        if not experience_ok(lo, hi, cfg):
+        if not experience_ok(lo, hi, cfg, role):
             drop("experience range"); continue
-        s, why = score(j, cfg)
+        s, why = score(j, cfg, role)
         if s < cfg["min_score"]:
             drop("score below minimum"); continue
-        j.update(score=s, why="; ".join(why), exp=exp_label(lo, hi), key=job_key(j))
+        j.update(score=s, why="; ".join(why), exp=exp_label(lo, hi), key=job_key(j), type=role)
         kept.append(j)
     log(f"  Dropped: {dropped}")
     if STATS_SKIPPED_SITES[0]:
@@ -528,12 +546,20 @@ def posted_label(job: dict) -> str:
     return f"{int(round(a))} day{'s' if round(a) != 1 else ''} ago"
 
 
-FIELDS = ["found_on", "score", "title", "company", "location", "exp", "posted", "source", "link", "why"]
+FIELDS = ["found_on", "type", "score", "title", "company", "location", "exp", "posted", "source", "link", "why"]
 
 
 def write_csv(new: list[dict], today: str) -> Path:
     DATA.mkdir(exist_ok=True)
-    rows = [{"found_on": today, "score": j["score"], "title": j["title"], "company": j["company"],
+    if ALL_CSV.exists():  # add the "type" column to files written before it existed
+        old_rows = list(csv.DictReader(ALL_CSV.open(encoding="utf-8")))
+        if old_rows and "type" not in old_rows[0]:
+            with ALL_CSV.open("w", newline="", encoding="utf-8") as f:
+                w = csv.DictWriter(f, fieldnames=FIELDS)
+                w.writeheader()
+                for r in old_rows:
+                    w.writerow({**{k: r.get(k, "") for k in FIELDS}, "type": "QA"})
+    rows = [{"found_on": today, "type": j.get("type", "QA"), "score": j["score"], "title": j["title"], "company": j["company"],
              "location": j["location"], "exp": j["exp"], "posted": posted_label(j), "source": j["source"],
              "link": j["link"], "why": j["why"]} for j in new]
     day_file = DATA / f"matches_{today}.csv"
@@ -573,24 +599,31 @@ def email_html(new: list[dict], errors: list[str], today: str) -> str:
 
 
 def markdown_report(new: list[dict], errors: list[str], today: str) -> str:
-    lines = [f"# QA job matches – {today}", "",
-             f"**{len(new)} new roles** · manual-QA focus · Bengaluru or remote · minimum experience 4–7 years · posting date confirmed.",
+    qa = [j for j in new if j.get("type", "QA") == "QA"]
+    ba = [j for j in new if j.get("type") == "BA"]
+    lines = [f"# QA & BA job matches – {today}", "",
+             f"**{len(new)} new roles** ({len(qa)} QA, {len(ba)} Business Analyst / UAT) · Bengaluru or remote · posting date confirmed.",
              "Score = how well the post matches the resume (not a hiring chance).", ""]
-    if new:
-        lines += ["| Score | Role | Company | Location | Experience | Posted | Source |",
-                  "|---|---|---|---|---|---|---|"]
-        for j in new:
-            cell = lambda s: (s or "—").replace("|", "/").replace("\n", " ")
-            lines.append(f"| {j['score']} | [{cell(j['title'])}]({j['link']}) | {cell(j['company'])} | "
-                         f"{cell(j['location'])} | {cell(j['exp'])} | {posted_label(j)} | {cell(j['source'])} |")
-    else:
-        lines.append("No new matching jobs today.")
+    cell = lambda s: (s or "—").replace("|", "/").replace("\n", " ")
+
+    def table(title, jobs, note):
+        out = [f"## {title}", note, ""]
+        if not jobs:
+            return out + ["No new roles today.", ""]
+        out += ["| Score | Role | Company | Location | Experience | Posted | Source |", "|---|---|---|---|---|---|---|"]
+        for j in jobs:
+            out.append(f"| {j['score']} | [{cell(j['title'])}]({j['link']}) | {cell(j['company'])} | "
+                       f"{cell(j['location'])} | {cell(j['exp'])} | {posted_label(j)} | {cell(j['source'])} |")
+        return out + [""]
+
+    lines += table("QA / Testing", qa, "_Manual-QA focus, minimum experience 4–7 years._")
+    lines += table("Business Analyst / UAT", ba, "_Career-move roles, minimum experience 1–7 years. Check each post for MBA or other degree requirements._")
     problems = errors + SOURCE_WARNINGS
     if problems:
-        lines += ["", "_Some sources had problems today: " + "; ".join(problems) + "_"]
+        lines += ["_Some sources had problems today: " + "; ".join(problems) + "_", ""]
     if RUN_STATS:
         d = ", ".join(f"{k}: {v}" for k, v in sorted(RUN_STATS.get("dropped", {}).items(), key=lambda kv: -kv[1]))
-        lines += ["", f"<sub>Checked {RUN_STATS.get('collected', 0)} job posts today. Left out: {d or 'none'}.</sub>"]
+        lines += [f"<sub>Checked {RUN_STATS.get('collected', 0)} job posts today. Left out: {d or 'none'}.</sub>"]
     return "\n".join(lines) + "\n"
 
 

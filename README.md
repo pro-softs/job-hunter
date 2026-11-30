@@ -1,4 +1,4 @@
-# QA Job Hunter
+# QA & BA Job Hunter
 
 A small program that runs every morning at **8:17 AM IST** (with a backup attempt at 10:17 if GitHub skips the first) on GitHub's computers (free), so your Mac can be off.
 
@@ -11,7 +11,8 @@ Each run:
    - **Company career boards** you list in `config.yaml`. Bosch is already added.
 2. Keeps only jobs that are:
    - posted in the **last 15 days**, with a known posting date. Undated listings are usually old reposts, so they're left out.
-   - a **QA / testing** role, with automation-only, junior, hardware and other unrelated titles removed
+   - a **QA / testing** role, or a **Business Analyst / UAT** role (listed separately, with a minimum of 1–7 years and its own scoring; posts needing an MBA, Power BI and similar score lower)
+   - for QA roles: a **QA / testing** role, with automation-only, junior, hardware and other unrelated titles removed
    - in **Bengaluru**, or **remote in India**
    - asking for a **minimum of 4 to 7 years** of experience, so "4+", "5–8" and "6+" pass but "2+", "3–5" and "8+" are dropped. Jobs that don't state any experience are left out.
 3. Gives each job a **match score (0–100)** for how well the post fits the resume. It rewards manual, functional, UAT and regression work, Postman, JIRA and SQL, the insurance, payments, fintech and e-commerce domains, and lead duties. It lowers the score for automation-heavy roles that need Selenium, Java or SDET skills. The score is not a hiring chance.
@@ -66,6 +67,8 @@ After about 1 minute, open the run: the job list is shown on the run page, and a
 Edit `config.yaml` on GitHub (click the file → pencil icon):
 
 - `max_age_days`: how recent a job must be (default 15).
+- `ba_min_years_from` / `ba_min_years_to`, `ba_title_match`, `weights_ba`: the same settings for Business Analyst / UAT roles.
+- `apify.fetch_days`: how many days back each daily search looks (default 3, so results are new each day).
 - `min_years_from` / `min_years_to`: the range the job's minimum experience must fall in (default 4–7).
 - `keep_unstated_experience`: set to `true` to also see jobs that don't mention years of experience.
 - `keep_unknown_dates`: set to `true` to also see jobs with no posting date. These are often old.

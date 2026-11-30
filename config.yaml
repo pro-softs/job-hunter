@@ -114,7 +114,7 @@ title_must_match: '\b(qa|quality (analyst|assurance|engineer)|test(er|ing)?|uat|
 # Business Analyst / UAT titles (scored with weights_ba below).
 ba_title_match: '\b(business analyst|it business analyst|business systems analyst|functional analyst|functional consultant|uat (lead|analyst|manager|coordinator)|qa ?/ ?ba|ba ?/ ?qa|product analyst)\b'
 ba_title_exclude: '\b(data analyst|financial analyst|business development|sales|marketing|hr|human resources|intern|fresher|trainee|director|head of|vp|salesforce|sap (fico|mm|sd|abap)|tableau|power bi)\b'
-title_exclude: '\b(intern|internship|fresher|trainee|junior|jr\.?|director|vp|head of|architect|performance|security|penetration|hardware|mechanical|manufacturing|quality control|qc inspector|quality inspector|supplier quality|food|pharma|clinical|data quality|automotive|embedded|validation engineer)\b'
+title_exclude: '\b(intern|internship|fresher|trainee|junior|jr\.?|director|vp|head of|architect|performance|security|penetration|hardware|mechanical|manufacturing|quality control|qc inspector|quality inspector|supplier quality|food|pharma|clinical|data quality|automotive|embedded|validation engineer|etl|bi and etl|data warehouse|dwh|big data)\b'
 
 # Keyword weights. Matched in title + description (case-insensitive).
 weights:

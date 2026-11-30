@@ -68,12 +68,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "$(cat data/new_count.txt 2>/dev/null || echo 0)" != "0" ]; then
-            gh issue create \
-              --title "$(head -1 data/latest.md | sed 's/^# //')" \
-              --body-file data/latest.md \
-              --assignee "${{ github.repository_owner }}"
-          fi
+          # Post every day, even with 0 new jobs, so it's clear the search ran.
+          n=$(cat data/new_count.txt 2>/dev/null || echo 0)
+          gh issue create \
+            --title "$(head -1 data/latest.md | sed 's/^# //') – $n new" \
+            --body-file data/latest.md \
+            --assignee "${{ github.repository_owner }}"
 
       - name: Save results to the repo
         if: always() && steps.guard.outputs.skip != 'true'

@@ -1,6 +1,6 @@
-# QA & BA job matches – 2026-12-02
+# QA & BA job matches – 2026-12-03
 
-**13 new roles** (12 QA, 1 Business Analyst / UAT) · Bengaluru or remote · posting date confirmed.
+**13 new roles** (4 QA, 9 Business Analyst / UAT) · Bengaluru or remote · posting date confirmed.
 Score = how well the post matches the resume (not a hiring chance).
 
 ## QA / Testing
@@ -8,24 +8,24 @@ _Manual-QA focus, minimum experience 4–7 years._
 
 | Score | Role | Company | Location | Experience | Posted | Source |
 |---|---|---|---|---|---|---|
-| 97 | [Senior Functional Tester - Insurance](https://www.naukri.com/job-listings-senior-functional-tester-insurance-ernst-young-llp-bengaluru-6-to-10-years-011226930077) | EY | Bengaluru | 6–10 yrs | Today | Naukri |
-| 89 | [Quality Engineer (Manual Testing Focus)](https://in.linkedin.com/jobs/view/quality-engineer-manual-testing-focus-at-huntingcube-4497033954?position=6&pageNum=0&refId=CmYttP5j8mofW3329%2FX%2Fvw%3D%3D&trackingId=b7zUXQvDYyX6UTiaIIQqdA%3D%3D) | HuntingCube | Bengaluru East, Karnataka, India | 4–7 yrs | Today | LinkedIn |
-| 78 | [Endur Functional Tester / Openlink Endur Test Analyst](https://in.linkedin.com/jobs/view/endur-functional-tester-openlink-endur-test-analyst-at-innova-esi-4496731388?position=16&pageNum=0&refId=CmYttP5j8mofW3329%2FX%2Fvw%3D%3D&trackingId=rU%2FxhsZOciZOMFyofWi8Ow%3D%3D) | Innova ESI | Bengaluru, Karnataka, India | 5+ yrs | Today | LinkedIn |
-| 78 | [Manual Testing Technical Lead](https://apna.co/job/bengaluru/manual-testing-technical-lead-testing-services-1464561777?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Birlasoft Limited | Bengaluru, Karnataka | 6+ yrs | Today | Google Jobs (Apna Jobs) |
-| 76 | [QA LEAD](https://www.naukri.com/job-listings-qa-lead-ninja-concepts-llc-india-7-to-12-years-011226033518) | Ninja Concepts, Llc | India | 7–12 yrs | Today | Naukri |
-| 76 | [Manual Tester](https://in.linkedin.com/jobs/view/manual-tester-at-wsa-%E2%80%93-wonderful-sound-for-all-4496702831?position=1&pageNum=0&refId=CmYttP5j8mofW3329%2FX%2Fvw%3D%3D&trackingId=7Sow%2F7EZgUb5q%2BMIDfurcQ%3D%3D) | WSA – Wonderful Sound for All | Bengaluru, Karnataka, India | 4–6 yrs | Today | LinkedIn |
-| 72 | [Endur QA Engineer – Functional Testing](https://in.linkedin.com/jobs/view/endur-qa-engineer-%E2%80%93-functional-testing-at-innova-esi-4496726637?position=11&pageNum=0&refId=CmYttP5j8mofW3329%2FX%2Fvw%3D%3D&trackingId=MUe%2B5fsMjbBvyAFZ3RgWuw%3D%3D) | Innova ESI | Bengaluru, Karnataka, India | 5+ yrs | Today | LinkedIn |
-| 67 | [AI Test Engineer](https://www.naukri.com/job-listings-ai-test-engineer-axa-global-business-services-pune-bengaluru-6-to-10-years-091126001691) | AXA Global Business Services | Pune, Bengaluru | 6–10 yrs | Today | Naukri |
-| 64 | [Test Engineer - Hire to Retire](https://in.linkedin.com/jobs/view/test-engineer-hire-to-retire-at-siemens-4494826607?position=15&pageNum=0&refId=CmYttP5j8mofW3329%2FX%2Fvw%3D%3D&trackingId=xocMmhRL4XHALgaSQupdHg%3D%3D) | Siemens | Bangalore Urban, Karnataka, India | 4–5 yrs | Today | LinkedIn |
-| 62 | [Senior Salesforce QA Engineer](https://www.naukri.com/job-listings-senior-salesforce-qa-engineer-trantor-bengaluru-6-to-11-years-011226017348) | Trantor | Bengaluru | 6–11 yrs | Today | Naukri |
-| 59 | [SRAM QA Engineer](https://www.naukri.com/job-listings-sram-qa-engineer-samsung-semiconductor-bengaluru-4-to-9-years-011226501127) | Samsung Semiconductor | Bengaluru | 4–9 yrs | Today | Naukri |
-| 56 | [STD Cell QA Engineer](https://www.naukri.com/job-listings-std-cell-qa-engineer-samsung-semiconductor-bengaluru-4-to-9-years-011226501137) | Samsung Semiconductor | Bengaluru | 4–9 yrs | Today | Naukri |
+| 72 | [Functional Tester](https://in.linkedin.com/jobs/view/functional-tester-at-galaxi-consulting-group-4496597456?position=22&pageNum=0&refId=NpLGqBVz6o1XaCcTzLG3vw%3D%3D&trackingId=K47b0jN5n2AiBZlyIkcSPQ%3D%3D) | Galaxi Consulting Group | Bangalore Urban, Karnataka, India | 5+ yrs | 2 days ago | LinkedIn |
+| 67 | [Test Engineer in Geology Domain](https://www.naukri.com/job-listings-test-engineer-in-geology-domain-luxoft-india-llp-bengaluru-4-to-9-years-021226950650) | Luxoft | Bengaluru | 4–9 yrs | Today | Naukri |
+| 67 | [Sap Quality Assurance Lead](https://www.naukri.com/job-listings-sap-quality-assurance-lead-vaisesika-consulting-bengaluru-7-to-12-years-021226020977) | Vaisesika Consulting | Bengaluru | 7–12 yrs | Today | Naukri |
+| 67 | [Workforce Software Support & Testing Consultant](https://www.naukri.com/job-listings-workforce-software-support-testing-consultant-cerebra-thane-bengaluru-6-to-10-years-231126021319) | Cerebra | Thane, Bengaluru | 6–10 yrs | Today | Naukri |
 
 ## Business Analyst / UAT
 _Career-move roles, minimum experience 1–7 years. Check each post for MBA or other degree requirements._
 
 | Score | Role | Company | Location | Experience | Posted | Source |
 |---|---|---|---|---|---|---|
-| 69 | [AES Guidewire ClaimCenter Business Analyst Senior Associate](https://in.linkedin.com/jobs/view/aes-guidewire-claimcenter-business-analyst-senior-associate-at-pwc-acceleration-center-india-4487477455?position=6&pageNum=0&refId=qK%2FGoQk3fXBW0Lub1cdJ1g%3D%3D&trackingId=5qUBzKt3yhKeQD87wvRhBQ%3D%3D) | PwC Acceleration Center India | Bengaluru East, Karnataka, India | 4–9 yrs | Today | LinkedIn |
+| 83 | [Japanese Bilingual Business Analyst](https://in.linkedin.com/jobs/view/japanese-bilingual-business-analyst-at-guidewire-software-4456156137?position=15&pageNum=0&refId=Fid%2FioomcR3d76lCMJxzDQ%3D%3D&trackingId=oXv2FnAdIzyQbMKZ47nTcw%3D%3D) | Guidewire Software | Bengaluru, Karnataka, India | 5–8 yrs | Today | LinkedIn |
+| 74 | [BUSINESS ANALYST - Business Analysis](https://www.naukri.com/job-listings-business-analyst-business-analysis-happiest-minds-technologies-pvt-ltd-bengaluru-3-to-8-years-021226502183) | Happiest Minds Technologies | Bengaluru | 3–8 yrs | Today | Naukri |
+| 70 | [Workday Finance Business analyst](https://www.naukri.com/job-listings-workday-finance-business-analyst-rsm-s-india-global-capability-center-hyderabad-bengaluru-delhi-ncr-2-to-6-years-021226047315) | RSM's India Global Capability Center | Hyderabad, Bengaluru, Delhi / NCR | 2–6 yrs | Today | Naukri |
+| 69 | [Solutions Consultant / Business Analyst – Rapid Prototyping – India](https://in.linkedin.com/jobs/view/solutions-consultant-business-analyst-%E2%80%93-rapid-prototyping-%E2%80%93-india-at-lyzr-ai-4497294914?position=18&pageNum=0&refId=Fid%2FioomcR3d76lCMJxzDQ%3D%3D&trackingId=oH2W%2BnGxwLIU5QvVVKB75w%3D%3D) | Lyzr AI | Bengaluru, Karnataka, India | 5+ yrs | Today | LinkedIn |
+| 68 | [Sr. Business Analyst](https://in.linkedin.com/jobs/view/sr-business-analyst-at-clean-harbors-4400310748?position=8&pageNum=0&refId=Fid%2FioomcR3d76lCMJxzDQ%3D%3D&trackingId=kwfyLYGoGvsT0wQinwKJBQ%3D%3D) | Clean Harbors | Bengaluru, Karnataka, India | 6–10 yrs | Today | LinkedIn |
+| 66 | [Functional Analyst](https://in.linkedin.com/jobs/view/functional-analyst-at-retail-insights-4496978202?position=6&pageNum=0&refId=Fid%2FioomcR3d76lCMJxzDQ%3D%3D&trackingId=oqUtMR9%2F4aK8xlKgyrw3Aw%3D%3D) | Retail Insights | Bengaluru, Karnataka, India | 4–6 yrs | Today | LinkedIn |
+| 64 | [Lead Business Analyst [T500-31249]](https://in.linkedin.com/jobs/view/lead-business-analyst-t500-31249-at-fm-4497622819?position=4&pageNum=0&refId=Fid%2FioomcR3d76lCMJxzDQ%3D%3D&trackingId=EcI63A1gH6TsmtCIficRRg%3D%3D) | FM | Bengaluru, Karnataka, India | 6+ yrs | Today | LinkedIn |
+| 63 | [Lead I - Enterprise Solutions(SAP Business Analyst, MM,SD)](https://in.linkedin.com/jobs/view/lead-i-enterprise-solutions-sap-business-analyst-mm-sd-at-ust-4495404611?position=20&pageNum=0&refId=Fid%2FioomcR3d76lCMJxzDQ%3D%3D&trackingId=%2Fex%2Fc3MRfNjj%2BpO7aiNT9w%3D%3D) | UST | Bengaluru, Karnataka, India | 5–8 yrs | Today | LinkedIn |
+| 61 | [Business Analyst](https://in.linkedin.com/jobs/view/business-analyst-at-rsm-us-llp-4496936237?position=9&pageNum=0&refId=Fid%2FioomcR3d76lCMJxzDQ%3D%3D&trackingId=Qv99FA1E2BgHUzK1wWPwZQ%3D%3D) | RSM US LLP | Bengaluru, Karnataka, India | 3–5 yrs | Today | LinkedIn |
 
-<sub>Checked 408 job posts today. Left out: not a QA or BA title: 192, experience range: 58, score below minimum: 37, automation-only title: 36, location: 17, no posting date: 15, excluded title: 11, republishing site (often closed): 7, too old: 3.</sub>
+<sub>Checked 419 job posts today. Left out: not a QA or BA title: 212, experience range: 56, score below minimum: 33, automation-only title: 33, location: 18, no posting date: 16, excluded title: 8, republishing site (often closed): 6, too old: 3.</sub>

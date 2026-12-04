@@ -1,4 +1,4 @@
-# Job Hunter settings for Supriya (Senior QA, manual-heavy). Sources: Naukri + LinkedIn (Apify), Google Jobs India (SerpApi).
+# Job Hunter settings for Supriya (Senior QA / QA lead: AI-assisted testing, Playwright, insurance domain, plus BA/UAT). Sources: Naukri + LinkedIn (Apify), Google Jobs India (SerpApi).
 # Edit this file on GitHub to change what the daily search looks for.
 
 # Only keep jobs posted within this many days.
@@ -32,13 +32,13 @@ serpapi:              # Google Jobs India (covers Naukri, LinkedIn, Indeed India
   # Free plan = 250 searches a month. 7 searches a day = about 210 a month.
   # Each line is one search. Add "| <place>" to search a different place.
   queries:
-    - "manual testing jobs in Bangalore"
-    - "senior test engineer manual testing Bengaluru"
-    - "QA lead manual testing Bangalore"
+    - "QA lead jobs Bangalore"
+    - "AI testing GenAI QA jobs Bangalore"
+    - "LLM evaluation AI quality analyst remote | India"
+    - "Guidewire insurance QA testing Bangalore"
+    - "UAT lead insurance banking Bangalore"
     - "IT business analyst insurance banking Bangalore"
-    - "insurance domain testing jobs Bangalore"
-    - "UAT tester banking fintech Bangalore"
-    - "manual testing work from home | India"
+    - "quality engineering lead Playwright Bangalore"
   location: "Bengaluru, Karnataka, India"
   google_domain: "google.co.in"
   # Sites that copy job posts and keep them up after they close. Results from these are dropped.
@@ -60,24 +60,24 @@ apify:
     max_per_search: 25
     # Each line: search words | place (optional) | Naukri experience filter (optional, default 7)
     queries:
-      - "manual testing"
-      - "manual test lead"
-      - "qa lead manual testing"
-      - "functional testing"
-      - "software test engineer"
+      - "qa lead"
+      - "ai testing"
+      - "genai testing | remote"
+      - "playwright testing"
+      - "guidewire testing"
       - "insurance domain testing"
+      - "uat lead"
       - "manual testing | remote"
       - "it business analyst | bangalore | 3"
-      - "business analyst fintech | bangalore | 3"
   linkedin:
     actor: "curious_coder/linkedin-jobs-scraper"
     location: "Bengaluru, Karnataka, India"
     max_per_search: 20
     queries:
-      - "manual testing"
-      - "manual QA lead"
+      - "QA lead"
+      - "AI testing"
+      - "LLM evaluation | india"
       - "IT business analyst"
-      - "manual QA | india"
 
 adzuna:
   country: "in"
@@ -109,7 +109,9 @@ company_boards:
 
 # ---------------------------------------------------------------- scoring
 # Title must look like a QA / testing role.
-title_must_match: '\b(qa|quality (analyst|assurance|engineer)|test(er|ing)?|uat|sdet)\b'
+title_must_match: '\b(qa|qe|quality (analyst|assurance|engineer|engineering)|test(er|ing)?|uat|sdet|llm evaluat\w*|ai evaluat\w*|model evaluat\w*|ai quality|ai trainer|red team\w*)\b'
+# Words in a QA title that earn +8 (roles she fits best).
+title_bonus: 'manual|functional|uat|ai\b|genai|llm|playwright|guidewire|duck creek|insurance|qa lead|test lead|quality engineering lead|qe lead'
 # Titles to drop outright.
 # Business Analyst / UAT titles (scored with weights_ba below).
 ba_title_match: '\b(business analyst|it business analyst|business systems analyst|functional analyst|functional consultant|uat (lead|analyst|manager|coordinator)|qa ?/ ?ba|ba ?/ ?qa|product analyst)\b'
@@ -134,14 +136,18 @@ weights:
     words: ["lead", "mentor", "team of", "test strategy", "test planning", "estimation", "stakeholder"]
     points: 3
     cap: 9
-  ai:
-    words: ["ai tools", "ai-assisted", "chatgpt", "copilot", "claude", "genai", "llm"]
-    points: 3
-    cap: 6
+  ai:                     # AI testing / LLM evaluation - growing area where she has an edge
+    words: ["ai tools", "ai-assisted", "ai testing", "ai-powered", "chatgpt", "copilot", "claude", "genai", "generative ai", "llm", "prompt", "chatbot", "model evaluation", "ai evaluation", "hallucination", "rag"]
+    points: 4
+    cap: 16
+  quality_eng:            # modern QE roles that match her Playwright + domain experience
+    words: ["playwright", "quality engineering", "shift-left", "guidewire", "duck creek", "policycenter", "claimcenter", "release management", "root cause"]
+    points: 4
+    cap: 12
   automation_heavy:       # penalty: roles that are really automation-only
-    words: ["sdet", "selenium", "java", "testng", "cucumber", "rest assured", "appium", "cypress", "python", "jenkins", "ci/cd", "framework development", "automation framework"]
-    points: -4
-    cap: -24
+    words: ["sdet", "selenium", "java", "testng", "cucumber", "rest assured", "appium", "cypress", "c#"]
+    points: -3
+    cap: -15
 
 # Email: sent only if SMTP_USER, SMTP_PASSWORD and EMAIL_TO are set.
 email_subject: "QA job matches"

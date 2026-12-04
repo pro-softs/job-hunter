@@ -474,9 +474,11 @@ def score(job: dict, cfg: dict, role: str = "QA") -> tuple[int, list[str]]:
         pts = max(pts, w["cap"]) if w["points"] < 0 else min(pts, w["cap"])
         total += pts
         why.append(f"{name} {pts:+d} ({', '.join(hits[:4])})")
-    if role == "QA" and ("manual" in job["title"].lower() or "functional" in job["title"].lower() or "uat" in job["title"].lower()):
+    bonus = cfg.get("title_bonus", r"manual|functional|uat")
+    m = re.search(rf"\b({bonus})", job["title"].lower()) if role == "QA" else None
+    if m:
         total += 8
-        why.append("manual in title +8")
+        why.append(f"'{m.group(1)}' in title +8")
     return max(0, min(100, total)), why
 
 
@@ -502,7 +504,8 @@ def evaluate(jobs: list[dict], cfg: dict) -> list[dict]:
             if excl.search(j["title"]):
                 drop("excluded title"); continue
             t = j["title"].lower()
-            if re.search(r"automation|sdet", t) and not re.search(r"manual|functional|uat", t):
+            if re.search(r"sdet", t) or (re.search(r"automation", t) and not re.search(
+                    r"manual|functional|uat|playwright|\bai\b|llm|genai|lead|quality engineer", t)):
                 drop("automation-only title"); continue
         else:
             drop("not a QA or BA title"); continue

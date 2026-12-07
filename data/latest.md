@@ -1,6 +1,6 @@
-# QA & BA job matches – 2026-12-06
+# QA & BA job matches – 2026-12-07
 
-**13 new roles** (9 QA, 4 Business Analyst / UAT) · Bengaluru or remote · posting date confirmed.
+**7 new roles** (6 QA, 1 Business Analyst / UAT) · Bengaluru or remote · posting date confirmed.
 Score = how well the post matches the resume (not a hiring chance).
 
 ## QA / Testing
@@ -8,24 +8,18 @@ _Manual-QA focus, minimum experience 4–7 years._
 
 | Score | Role | Company | Location | Experience | Posted | Source |
 |---|---|---|---|---|---|---|
-| 95 | [Senior JavaScript Automation Test Engineer with AI & Agentic Testing](https://www.naukri.com/job-listings-senior-javascript-automation-test-engineer-with-ai-agentic-testing-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926022085) | Epam Systems | Hyderabad, Chennai, Bengaluru | 5–8 yrs | 1 day ago | Naukri |
-| 90 | [Senior Python Automation Test Engineer with AI](https://www.naukri.com/job-listings-senior-python-automation-test-engineer-with-ai-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926018148) | Epam Systems | Hyderabad, Chennai, Bengaluru | 5–8 yrs | 1 day ago | Naukri |
-| 89 | [Senior Test Engineer](https://www.naukri.com/job-listings-senior-test-engineer-sapient-publicissapient-pune-gurugram-bengaluru-6-to-10-years-051226014123) | Sapient (publicissapient) | Pune, Gurugram, Bengaluru | 6–10 yrs | Today | Naukri |
-| 77 | [Senior Java Automation Test Engineer with AI](https://www.naukri.com/job-listings-senior-java-automation-test-engineer-with-ai-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926018334) | Epam Systems | Hyderabad, Chennai, Bengaluru | 5–8 yrs | 1 day ago | Naukri |
-| 72 | [Banking QA / Test Engineer (Digital, Payments, Core Banking, KYC)](https://www.naukri.com/job-listings-banking-qa-test-engineer-digital-payments-core-banking-kyc-sansid-solutions-bengaluru-5-to-8-years-051226015192) | Sansid Solutions | Bengaluru | 5–8 yrs | Today | Naukri |
-| 65 | [Test Engineer, Lead](https://in.linkedin.com/jobs/view/test-engineer-lead-at-ametek-4482753991?position=20&pageNum=0&refId=pSL08qsXpp3bowHLAtPf7Q%3D%3D&trackingId=SVvezP54PCsF17lxsUsj9g%3D%3D) | AMETEK | Bengaluru, Karnataka, India | 6–8 yrs | 1 day ago | LinkedIn |
-| 62 | [Associate Quality Engineer](https://www.naukri.com/job-listings-associate-quality-engineer-thoughtfocus-hyderabad-bengaluru-delhi-ncr-5-to-10-years-271126056177) | ThoughtFocus | Hyderabad, Bengaluru, Delhi / NCR | 5–10 yrs | Today | Naukri |
-| 62 | [Senior Automation Test Engineer - Java with Playwright](https://www.naukri.com/job-listings-senior-automation-test-engineer-java-with-playwright-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926019835) | Epam Systems | Hyderabad, Chennai, Bengaluru | 5–8 yrs | 1 day ago | Naukri |
-| 57 | [Senior Qa Engineer](https://www.naukri.com/job-listings-senior-qa-engineer-indihire-consultants-bengaluru-4-to-9-years-021226015986) | Indihire Consultants | Bengaluru | 4–9 yrs | Today | Naukri |
+| 100 | [Lead Technical Quality Assurance Engineer](https://in.linkedin.com/jobs/view/lead-technical-quality-assurance-engineer-at-epsilon-4464535652?position=3&pageNum=0&refId=L2C0yOfESsXgyHdZlnuU7g%3D%3D&trackingId=a4gJ4ELV8WHeMiKTKhLicA%3D%3D) | Epsilon | Bengaluru, Karnataka, India | 7+ yrs | 1 day ago | LinkedIn |
+| 100 | [QA Engineer , Associate](https://www.naukri.com/job-listings-qa-engineer-associate-alchelyst-bengaluru-5-to-10-years-041226502290) | Alchelyst | Bengaluru | 5–10 yrs | 3 days ago | Naukri |
+| 92 | [Senior QA Engineer - Playwright [T500-31256]](https://in.linkedin.com/jobs/view/senior-qa-engineer-playwright-t500-31256-at-ansr-4498510117?refId=IwVY5AdLYl62ksL8O0VRng%3D%3D&trackingId=SsKEr0vdIJGCPZDR3GdYmQ%3D%3D&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | ANSR | Bengaluru, Karnataka | 5–8 yrs | 3 days ago | Google Jobs (LinkedIn) |
+| 72 | [QA Engineer](https://www.naukri.com/job-listings-qa-engineer-bahwan-cybertek-hyderabad-chennai-bengaluru-7-to-13-years-041226501257) | Bahwan CyberTek | Hyderabad, Chennai, Bengaluru | 7–13 yrs | 3 days ago | Naukri |
+| 66 | [QA Engineer - Tosca](https://www.naukri.com/job-listings-qa-engineer-tosca-rockwell-automation-bengaluru-4-to-9-years-041226500789) | Rockwell Automation | Bengaluru | 4–9 yrs | 3 days ago | Naukri |
+| 58 | [Lead Software Test Engineer - SIL (Software-In-Loop)](https://www.naukri.com/job-listings-lead-software-test-engineer-sil-software-in-loop-tvs-motor-bengaluru-7-to-12-years-061226002424) | TVS Motor | Bengaluru | 7–12 yrs | Today | Naukri |
 
 ## Business Analyst / UAT
 _Career-move roles, minimum experience 1–7 years. Check each post for MBA or other degree requirements._
 
 | Score | Role | Company | Location | Experience | Posted | Source |
 |---|---|---|---|---|---|---|
-| 81 | [Senior Business Analyst](https://www.naukri.com/job-listings-senior-business-analyst-virtusa-hyderabad-chennai-bengaluru-7-to-11-years-051226010412) | Virtusa | Hyderabad, Chennai, Bengaluru | 7–11 yrs | Today | Naukri |
-| 80 | [Business Analyst](https://in.linkedin.com/jobs/view/business-analyst-at-deloitte-4495777673?position=5&pageNum=0&refId=8qJDFIx8TiQXaBgFrRhGMA%3D%3D&trackingId=2XP8RlFMKUDTbGYFWJBjOA%3D%3D) | Deloitte | Bengaluru, Karnataka, India | 3–5 yrs | 2 days ago | LinkedIn |
-| 72 | [Business Analyst , Senior Business Analyst](https://www.naukri.com/job-listings-business-analyst-senior-business-analyst-vaps-technosoft-bengaluru-2-to-7-years-051226010505) | Vaps Technosoft | Bengaluru | 2–7 yrs | Today | Naukri |
-| 72 | [Senior Business Analyst - Regulatory Reporting](https://www.naukri.com/job-listings-senior-business-analyst-regulatory-reporting-epam-systems-hyderabad-bengaluru-5-to-8-years-061126025970) | Epam Systems | Hyderabad, Bengaluru | 5–8 yrs | 1 day ago | Naukri |
+| 70 | [Business Analyst](https://in.linkedin.com/jobs/view/business-analyst-at-terralogic-4495767807?position=11&pageNum=0&refId=rg%2BT13MkEb3oOUX4QpuDUQ%3D%3D&trackingId=guXW7zLvFNSHircBe1w1tQ%3D%3D) | Terralogic | Bengaluru, Karnataka, India | 3+ yrs | 3 days ago | LinkedIn |
 
-<sub>Checked 414 job posts today. Left out: not a QA or BA title: 217, automation-only title: 45, experience range: 39, excluded title: 23, score below minimum: 15, republishing site (often closed): 15, no posting date: 9, too old: 5, location: 4.</sub>
+<sub>Checked 398 job posts today. Left out: not a QA or BA title: 213, automation-only title: 49, experience range: 33, score below minimum: 16, excluded title: 15, republishing site (often closed): 13, too old: 8, no posting date: 7, location: 6.</sub>

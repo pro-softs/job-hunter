@@ -604,6 +604,8 @@ def email_html(new: list[dict], errors: list[str], today: str) -> str:
 def markdown_report(new: list[dict], errors: list[str], today: str) -> str:
     qa = [j for j in new if j.get("type", "QA") == "QA"]
     ba = [j for j in new if j.get("type") == "BA"]
+    for n, j in enumerate(qa + ba, 1):
+        j["n"] = n
     lines = [f"# QA & BA job matches – {today}", "",
              f"**{len(new)} new roles** ({len(qa)} QA, {len(ba)} Business Analyst / UAT) · Bengaluru or remote · posting date confirmed.",
              "Score = how well the post matches the resume (not a hiring chance).", ""]
@@ -613,14 +615,24 @@ def markdown_report(new: list[dict], errors: list[str], today: str) -> str:
         out = [f"## {title}", note, ""]
         if not jobs:
             return out + ["No new roles today.", ""]
-        out += ["| Score | Role | Company | Location | Experience | Posted | Source |", "|---|---|---|---|---|---|---|"]
+        out += ["| # | Score | Role | Company | Location | Experience | Posted | Resume to send |", "|---|---|---|---|---|---|---|---|"]
         for j in jobs:
-            out.append(f"| {j['score']} | [{cell(j['title'])}]({j['link']}) | {cell(j['company'])} | "
-                       f"{cell(j['location'])} | {cell(j['exp'])} | {posted_label(j)} | {cell(j['source'])} |")
+            out.append(f"| {j['n']} | {j['score']} | [{cell(j['title'])}]({j['link']}) | {cell(j['company'])} | "
+                       f"{cell(j['location'])} | {cell(j['exp'])} | {posted_label(j)} | {cell(j.get('kit', {}).get('resume'))} |")
         return out + [""]
 
-    lines += table("QA / Testing", qa, "_Manual-QA focus, minimum experience 4–7 years._")
+    lines += table("QA / Testing", qa, "_Minimum experience 4–7 years._")
     lines += table("Business Analyst / UAT", ba, "_Career-move roles, minimum experience 1–7 years. Check each post for MBA or other degree requirements._")
+    if new:
+        lines += ["## Ready to apply", "_Open the link, attach the resume named, and paste the note where the form has a message box. "
+                  "To apply together with Claude, tell it the numbers, for example \"apply to 1, 3\"._", ""]
+        for j in qa + ba:
+            k = j.get("kit", {})
+            lines += [f"<details><summary><b>{j['n']}. {html.escape(j['title'])} – {html.escape(j['company'] or '—')}</b></summary>", "",
+                      f"- **Link:** {j['link']}", f"- **Resume:** {k.get('resume', '—')}", f"- **How:** {k.get('how', '—')}"]
+            if k.get("email"):
+                lines.append(f"- **Recruiter email in the post:** {k['email']}")
+            lines += ["- **Note to paste:**", "", "```text", k.get("note", ""), "```", "", "</details>", ""]
     problems = errors + SOURCE_WARNINGS
     if problems:
         lines += ["_Some sources had problems today: " + "; ".join(problems) + "_", ""]
@@ -650,6 +662,65 @@ def send_email(subject: str, html_body: str, attachment: Path | None) -> None:
     log(f"  Email: sent to {to}")
 
 
+# ------------------------------------------------------------------ apply kit
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+NOTE_POINTS = [  # (words in the job post, line for the cover note) - only things on her resume
+    (r"\bai\b|genai|llm|generative|copilot|claude", "I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements"),
+    (r"playwright|automation", "I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model"),
+    (r"api|postman|rest", "I test REST APIs in Postman (20+ endpoints for policy, claims and payments)"),
+    (r"insurance|guidewire|policy|claims", "I have 3+ years on a digital vehicle insurance platform covering policy purchase, renewal and claims"),
+    (r"payment|fintech|banking|cards", "I have tested payment flows end to end, including failures and refunds, and 5 payment gateway integrations"),
+    (r"\buat\b|user acceptance", "I run UAT for policy, renewal and claims journeys before go-live"),
+    (r"sql|database|data validation", "I use SQL for data validation and defect investigation"),
+    (r"\bsap\b|inventory|erp", "I tested SAP inventory, supplier and purchase-order workflows across 20+ stores"),
+    (r"lead|mentor|team", "I lead a 4-member QA team and work closely with product owners, BAs and developers"),
+    (r"mobile|android|ios", "I test web, Android and iOS apps, including cross-device runs on BrowserStack"),
+]
+BA_POINTS = [
+    (r"requirement|user stor|acceptance criteria|brd|frd", "I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development"),
+    (r"\buat\b|user acceptance", "I run UAT for policy, renewal and claims journeys before go-live"),
+    (r"insurance|policy|claims", "I know insurance business rules well: policy purchase, renewal, claims, premiums, add-ons and discounts"),
+    (r"payment|fintech|banking|cards", "I have worked on payment flows end to end, including failures, refunds and 5 payment gateways"),
+    (r"sql|data", "I use SQL to check data across systems"),
+    (r"\bsap\b|inventory|erp|supply", "I worked on SAP inventory, supplier and purchase-order workflows across 20+ stores"),
+    (r"stakeholder|product owner|agile|scrum", "I work daily with product owners, developers and UX in Agile sprints, and lead a 4-member team"),
+]
+
+
+def apply_kit(job: dict, cfg: dict) -> dict:
+    """Which resume to send, how to apply, a recruiter email if the post has one, and a short cover note."""
+    ak = cfg.get("apply", {})
+    resumes = ak.get("resumes", {})
+    text = f"{job['title']} {job.get('description', '')}".lower()
+    role = job.get("type", "QA")
+    if role == "BA":
+        resume = resumes.get("ba", "Business Analyst resume")
+    elif re.search(ak.get("ai_title", r"\bai\b|genai|llm|gen ai"), job["title"].lower()):
+        resume = resumes.get("ai", "AI-testing resume")
+    else:
+        resume = resumes.get("qa", "QA resume")
+    link = job["link"].lower()
+    if "naukri.com" in link:
+        how = "Naukri: Apply button (may redirect to the company site)"
+    elif "linkedin.com" in link:
+        how = "LinkedIn: Easy Apply, or Apply on company site"
+    else:
+        how = "Company or job-board page: Apply button"
+    skip = ak.get("email_skip", r"noreply|no-reply|donotreply|example\.|support@|info@|privacy|accommodat")
+    emails = [e for e in dict.fromkeys(EMAIL_RE.findall(job.get("description", ""))) if not re.search(skip, e.lower())]
+    points = [line for pat, line in (BA_POINTS if role == "BA" else NOTE_POINTS) if re.search(pat, text)][:3]
+    if not points:
+        points = [NOTE_POINTS[8][1], NOTE_POINTS[2][1]] if role != "BA" else [BA_POINTS[0][1], BA_POINTS[1][1]]
+    intro = ("I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis."
+             if role == "BA" else "I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products.")
+    company = job["company"] or "your company"
+    note = (f"Hi, I'm applying for the {job['title']} role at {company}. {intro} "
+            + " ".join(p + "." for p in points)
+            + " My resume is attached, and I'd be glad to talk. Thanks, Supriya")
+    return {"resume": resume, "how": how, "email": emails[0] if emails else "", "note": note}
+
+
+
 # ------------------------------------------------------------------ main
 def main() -> int:
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
@@ -668,6 +739,8 @@ def main() -> int:
     SEEN_FILE.write_text(json.dumps(seen, indent=0))
     log(f"Matches: {len(matches)}  New (not sent before): {len(new)}")
 
+    for j in new:
+        j["kit"] = apply_kit(j, cfg)
     day_file = write_csv(new, today)
     for j in new[:15]:
         log(f"  [{j['score']}] {j['title']} – {j['company']} – {j['location']} – {posted_label(j)}\n        {j['link']}")
@@ -675,6 +748,9 @@ def main() -> int:
     report = markdown_report(new, errors, today)
     (DATA / "latest.md").write_text(report, encoding="utf-8")
     (DATA / "new_count.txt").write_text(str(len(new)))
+    queue = [{"n": j.get("n"), "type": j.get("type", "QA"), "title": j["title"], "company": j["company"], "link": j["link"],
+              "score": j["score"], **j["kit"]} for j in sorted(new, key=lambda j: j.get("n", 0))]
+    (DATA / "apply_queue.json").write_text(json.dumps({"date": today, "jobs": queue}, indent=1, ensure_ascii=False), encoding="utf-8")
     (DATA / "last_run.txt").write_text(today)
     if os.getenv("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:

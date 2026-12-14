@@ -170,3 +170,11 @@ weights_ba:
     words: ["mba", "chartered accountant", "cfa", "salesforce", "sap fico", "power bi", "tableau", "python"]
     points: -6
     cap: -18
+
+# Ready-to-apply details added to each job in the daily list.
+apply:
+  resumes:                      # file names of the resumes she has
+    qa: "Supriya_Senior_QA_Resume"
+    ai: "Supriya_Resume_Senior_QA_Payoneer (AI-testing version)"
+    ba: "Supriya_Resume_Business_Analyst"
+  ai_title: '\bai\b|genai|gen ai|llm|generative'

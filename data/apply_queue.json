@@ -1,4 +1,41 @@
 {
- "date": "2026-12-15",
- "jobs": []
+ "date": "2026-12-16",
+ "jobs": [
+  {
+   "n": 1,
+   "type": "QA",
+   "title": "GenAI QA Automation Engineer-Senior Associate",
+   "company": "PwC Acceleration Center India",
+   "link": "https://in.linkedin.com/jobs/view/genai-qa-automation-engineer-senior-associate-at-pwc-acceleration-center-india-4475736514?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "score": 100,
+   "resume": "Supriya_Resume_Senior_QA_Payoneer (AI-testing version)",
+   "how": "LinkedIn: Easy Apply, or Apply on company site",
+   "email": "",
+   "note": "Hi, I'm applying for the GenAI QA Automation Engineer-Senior Associate role at PwC Acceleration Center India. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+  },
+  {
+   "n": 2,
+   "type": "QA",
+   "title": "IN-Senior Associate_ Guidewire QA (CC)_TC Guidewire_ Advisory_ Bangalore",
+   "company": "PwC India",
+   "link": "https://careerscan.in/jobs/in-senior-associate-guidewire-qa-cc-tc-guidewire-advisory-bangalore-muhdyxyo-12318-3r9b?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "score": 80,
+   "resume": "Supriya_Senior_QA_Resume",
+   "how": "Company or job-board page: Apply button",
+   "email": "",
+   "note": "Hi, I'm applying for the IN-Senior Associate_ Guidewire QA (CC)_TC Guidewire_ Advisory_ Bangalore role at PwC India. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have 3+ years on a digital vehicle insurance platform covering policy purchase, renewal and claims. I use SQL for data validation and defect investigation. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+  },
+  {
+   "n": 3,
+   "type": "QA",
+   "title": "Senior QA Engineer (Protocol Testing)",
+   "company": "Mobileum",
+   "link": "https://in.linkedin.com/jobs/view/senior-qa-engineer-protocol-testing-at-mobileum-4499093673?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "score": 64,
+   "resume": "Supriya_Senior_QA_Resume",
+   "how": "LinkedIn: Easy Apply, or Apply on company site",
+   "email": "",
+   "note": "Hi, I'm applying for the Senior QA Engineer (Protocol Testing) role at Mobileum. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I run UAT for policy, renewal and claims journeys before go-live. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+  }
+ ]
 }

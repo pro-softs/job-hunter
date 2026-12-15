@@ -177,4 +177,6 @@ apply:
     qa: "Supriya_Senior_QA_Resume"
     ai: "Supriya_Resume_Senior_QA_Payoneer (AI-testing version)"
     ba: "Supriya_Resume_Business_Analyst"
+  # One line on when she can join; added to every cover note. Update or remove when it changes.
+  availability: "I have resigned and can join immediately; my last working day is 24 December 2026."
   ai_title: '\bai\b|genai|gen ai|llm|generative'

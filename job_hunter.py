@@ -716,6 +716,7 @@ def apply_kit(job: dict, cfg: dict) -> dict:
     company = job["company"] or "your company"
     note = (f"Hi, I'm applying for the {job['title']} role at {company}. {intro} "
             + " ".join(p + "." for p in points)
+            + (" " + ak["availability"] if ak.get("availability") else "")
             + " My resume is attached, and I'd be glad to talk. Thanks, Supriya")
     return {"resume": resume, "how": how, "email": emails[0] if emails else "", "note": note}
 

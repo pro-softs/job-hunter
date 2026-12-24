@@ -1,6 +1,6 @@
-# QA & BA job matches – 2026-12-23
+# QA & BA job matches – 2026-12-24
 
-**12 new roles** (9 QA, 3 Business Analyst / UAT) · Bengaluru or remote · posting date confirmed.
+**17 new roles** (11 QA, 6 Business Analyst / UAT) · Bengaluru or remote · posting date confirmed.
 Score = how well the post matches the resume (not a hiring chance).
 
 ## QA / Testing
@@ -8,182 +8,252 @@ _Minimum experience 4–7 years._
 
 | # | Score | Role | Company | Location | Experience | Posted | Resume to send |
 |---|---|---|---|---|---|---|---|
-| 1 | 100 | [Sr QA Engineer - Implementations](https://in.linkedin.com/jobs/view/sr-qa-engineer-implementations-at-machinify-4503133058?position=24&pageNum=0&refId=25OAiFuhdsadTwtPiVciBQ%3D%3D&trackingId=42gwr2VFbudzYoo8%2F1t%2FnQ%3D%3D) | Machinify | Bengaluru, Karnataka, India | 5+ yrs | 2 days ago | Supriya_Senior_QA_Resume |
-| 2 | 81 | [Quality Analyst](https://www.naukri.com/job-listings-quality-analyst-embark-services-private-limited-bangalore-rural-5-to-8-years-221226028367) | Embarkgcc Services | Bangalore Rural | 5–8 yrs | Today | Supriya_Senior_QA_Resume |
-| 3 | 81 | [Senior Quality Analyst](https://www.naukri.com/job-listings-senior-quality-analyst-embark-services-private-limited-bangalore-rural-5-to-8-years-221226028321) | Embarkgcc Services | Bangalore Rural | 5–8 yrs | Today | Supriya_Senior_QA_Resume |
-| 4 | 79 | [Data QA - Playwright Automation](https://www.naukri.com/job-listings-data-qa-playwright-automation-acuity-analytics-chennai-bengaluru-6-to-11-years-221226025222) | Acuity Analytics | Chennai, Bengaluru | 6–11 yrs | Today | Supriya_Senior_QA_Resume |
-| 5 | 72 | [Lead I - Software Testing](https://in.linkedin.com/jobs/view/lead-i-software-testing-at-ust-4503525431?position=13&pageNum=0&refId=25OAiFuhdsadTwtPiVciBQ%3D%3D&trackingId=4WK%2Fzs3AyqVJwXIIAlfK6g%3D%3D) | UST | Bengaluru, Karnataka, India | 6–8 yrs | 1 day ago | Supriya_Senior_QA_Resume |
-| 6 | 68 | [Test Engineer](https://www.naukri.com/job-listings-test-engineer-zeiss-pharmaceutical-s-bengaluru-4-to-7-years-221226501905) | Zeiss Pharmaceuticals | Bengaluru | 4–7 yrs | Today | Supriya_Senior_QA_Resume |
-| 7 | 67 | [llm testing ai testing, Python, Automation Testing, RAG](https://www.naukri.com/job-listings-llm-testing-ai-testing-python-automation-testing-rag-tao-digital-hyderabad-pune-bengaluru-5-to-14-years-221226030899) | TAO Digital | Hyderabad, Pune, Bengaluru | 5–14 yrs | Today | Supriya_Resume_Senior_QA_Payoneer (AI-testing version) |
-| 8 | 62 | [Medical device testing](https://www.naukri.com/job-listings-medical-device-testing-idexcel-bengaluru-5-to-8-years-221226025711) | Idexcel | Bengaluru | 5–8 yrs | Today | Supriya_Senior_QA_Resume |
-| 9 | 61 | [AI/ML Test Engineer](https://in.linkedin.com/jobs/view/ai-ml-test-engineer-at-deloitte-4503540232?position=1&pageNum=0&refId=25OAiFuhdsadTwtPiVciBQ%3D%3D&trackingId=nabWCD4wZTdbyCZ7UZuu0Q%3D%3D) | Deloitte | Bengaluru, Karnataka, India | 4–6 yrs | 1 day ago | Supriya_Resume_Senior_QA_Payoneer (AI-testing version) |
+| 1 | 98 | [QA Automation Playwright Engineer](https://www.naukri.com/job-listings-qa-automation-playwright-engineer-ltm-kolkata-mumbai-bengaluru-6-to-11-years-231226016368) | LTM | Kolkata, Mumbai, Bengaluru | 6–11 yrs | Today | Supriya_Senior_QA_Resume |
+| 2 | 98 | [Pre-Validation, CSV & AI Quality](https://in.linkedin.com/jobs/view/pre-validation-csv-ai-quality-at-mareana-4503570873?position=11&pageNum=0&refId=P28lkL4ddtrVrit8w%2BcvYg%3D%3D&trackingId=4xVnJQibf1MmInQ1%2BAbrKg%3D%3D) | Mareana | Bengaluru, Karnataka, India | 5+ yrs | 1 day ago | Supriya_Resume_Senior_QA_Payoneer (AI-testing version) |
+| 3 | 91 | [Software QA Engineer – Agentic AI, LLM Testing & Python Automation from 5+ Years](https://in.linkedin.com/jobs/view/software-qa-engineer-%E2%80%93-agentic-ai-llm-testing-python-automation-from-5%2B-years-at-cisco-4505920846?position=1&pageNum=0&refId=P28lkL4ddtrVrit8w%2BcvYg%3D%3D&trackingId=xjQdfQOU8k46HEGkf8xm0g%3D%3D) | Cisco | Bengaluru, Karnataka, India | 5+ yrs | 1 day ago | Supriya_Resume_Senior_QA_Payoneer (AI-testing version) |
+| 4 | 84 | [QA Lead](https://www.naukri.com/job-listings-qa-lead-ropay-limited-liability-partnership-bengaluru-5-to-7-years-231226014941) | Ropay Limited Liability Partnership | Bengaluru | 5–7 yrs | Today | Supriya_Senior_QA_Resume |
+| 5 | 78 | [QE Engineer (SAP + Automation - Selenium/Playwright )](https://in.linkedin.com/jobs/view/qe-engineer-sap-%2B-automation-selenium-playwright-at-blackline-4502525151?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | BlackLine | Bengaluru, Karnataka | 4–6 yrs | 6 days ago | Supriya_Senior_QA_Resume |
+| 6 | 68 | [Software Test Engineer](https://www.naukri.com/job-listings-software-test-engineer-miles-education-bengaluru-4-to-8-years-231226013127) | Miles Education | Bengaluru | 4–8 yrs | Today | Supriya_Senior_QA_Resume |
+| 7 | 61 | [Qa Engineer(AI + Playwright)](https://www.naukri.com/job-listings-qa-engineer-ai-playwright-cognizant-hyderabad-chennai-bengaluru-6-to-10-years-231226030813) | Cognizant | Hyderabad, Chennai, Bengaluru | 6–10 yrs | Today | Supriya_Resume_Senior_QA_Payoneer (AI-testing version) |
+| 8 | 61 | [Quality Engineer-SAP Automation](https://www.naukri.com/job-listings-quality-engineer-sap-automation-ibm-india-pvt-limited-bengaluru-6-to-7-years-231226912395) | IBM | Bengaluru | 6–7 yrs | Today | Supriya_Senior_QA_Resume |
+| 9 | 61 | [Team Manager Quality Analyst Workday Testing](https://www.naukri.com/job-listings-team-manager-quality-analyst-workday-testing-sellcraft-global-solutions-bengaluru-6-to-10-years-231226011091) | Sellcraft Global Solutions | Bengaluru | 6–10 yrs | Today | Supriya_Senior_QA_Resume |
+| 10 | 59 | [QA Engineer with experience in Workday Financials](https://www.feedbackai.live/careers/6b22a12519895ad89bb09c56?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | UST | Bengaluru, Karnataka | 6–9 yrs | Today | Supriya_Senior_QA_Resume |
+| 11 | 58 | [Senior QA Engineer - Java, Cucumber, Selenium, Playwright](https://www.asaitech.in/jobs/careers-quest-global-com_P-125722/senior-qa-engineer-java-cucumber-selenium-playwright?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) | Quest Global | Bengaluru, Karnataka | 4–6 yrs | Today | Supriya_Senior_QA_Resume |
 
 ## Business Analyst / UAT
 _Career-move roles, minimum experience 1–7 years. Check each post for MBA or other degree requirements._
 
 | # | Score | Role | Company | Location | Experience | Posted | Resume to send |
 |---|---|---|---|---|---|---|---|
-| 10 | 81 | [Senior Analyst-GPP Business Analyst](https://in.linkedin.com/jobs/view/senior-analyst-gpp-business-analyst-at-mufg-4503716604?position=18&pageNum=0&refId=M56WBI1ykuqQ0%2F%2BqlvTRew%3D%3D&trackingId=kJwJLDUGOoQ8ZOkHmm1IdQ%3D%3D) | MUFG | Greater Bengaluru Area | 6–10 yrs | 1 day ago | Supriya_Resume_Business_Analyst |
-| 11 | 72 | [Business Analyst - SQL](https://www.naukri.com/job-listings-business-analyst-sql-cerebra-kochi-bhubaneswar-bengaluru-6-to-10-years-221226013974) | Cerebra | Kochi, Bhubaneswar, Bengaluru | 6–10 yrs | Today | Supriya_Resume_Business_Analyst |
-| 12 | 71 | [Business Analyst at A FinTech Company](https://www.naukri.com/job-listings-business-analyst-at-a-fintech-company-talentzo-delhi-bengaluru-2-to-6-years-221226032347) | Talentzo Delhi | Bengaluru | 2–6 yrs | Today | Supriya_Resume_Business_Analyst |
+| 12 | 86 | [Healthcare Business Analyst](https://www.naukri.com/job-listings-healthcare-business-analyst-qualitest-hyderabad-chennai-bengaluru-7-to-12-years-231226032333) | Qualitest | Hyderabad, Chennai, Bengaluru | 7–12 yrs | Today | Supriya_Resume_Business_Analyst |
+| 13 | 70 | [IT Business Analyst II](https://in.linkedin.com/jobs/view/it-business-analyst-ii-at-arista-networks-4503868117?position=2&pageNum=0&refId=Zjc3i8BMXyrl%2FC7Lde66sQ%3D%3D&trackingId=5h2ckmjp3lKMz2nM5beunA%3D%3D) | Arista Networks | Bengaluru, Karnataka, India | 7–10 yrs | 1 day ago | Supriya_Resume_Business_Analyst |
+| 14 | 69 | [Retail Business Analyst](https://www.naukri.com/job-listings-retail-business-analyst-delights-bengaluru-3-to-8-years-231226029140) | Job Delights | Bengaluru | 3–8 yrs | Today | Supriya_Resume_Business_Analyst |
+| 15 | 65 | [Senior Business Analyst - Geneva Upgrades & Reconversions](https://www.naukri.com/job-listings-senior-business-analyst-geneva-upgrades-reconversions-millennium-consulting-india-private-limited-bengaluru-2-to-6-years-231226930067) | Millennium Consulting | Bengaluru | 2–6 yrs | Today | Supriya_Resume_Business_Analyst |
+| 16 | 59 | [Business Analyst](https://www.naukri.com/job-listings-business-analyst-cirruslabs-hyderabad-pune-bengaluru-4-to-8-years-161226043017) | Cirruslabs | Hyderabad, Pune, Bengaluru | 4–8 yrs | Today | Supriya_Resume_Business_Analyst |
+| 17 | 55 | [Business Analyst](https://www.naukri.com/job-listings-business-analyst-fil-india-business-and-research-services-private-limited-bengaluru-2-to-4-years-231226929504) | Fidelity International | Bengaluru | 2–4 yrs | Today | Supriya_Resume_Business_Analyst |
 
 ## Ready to apply
 _Open the link, attach the resume named, and paste the note where the form has a message box. To apply together with Claude, tell it the numbers, for example "apply to 1, 3"._
 
-<details><summary><b>1. Sr QA Engineer - Implementations – Machinify</b></summary>
+<details><summary><b>1. QA Automation Playwright Engineer – LTM</b></summary>
 
-- **Link:** https://in.linkedin.com/jobs/view/sr-qa-engineer-implementations-at-machinify-4503133058?position=24&pageNum=0&refId=25OAiFuhdsadTwtPiVciBQ%3D%3D&trackingId=42gwr2VFbudzYoo8%2F1t%2FnQ%3D%3D
-- **Resume:** Supriya_Senior_QA_Resume
-- **How:** LinkedIn: Easy Apply, or Apply on company site
-- **Note to paste:**
-
-```text
-Hi, I'm applying for the Sr QA Engineer - Implementations role at Machinify. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
-```
-
-</details>
-
-<details><summary><b>2. Quality Analyst – Embarkgcc Services</b></summary>
-
-- **Link:** https://www.naukri.com/job-listings-quality-analyst-embark-services-private-limited-bangalore-rural-5-to-8-years-221226028367
+- **Link:** https://www.naukri.com/job-listings-qa-automation-playwright-engineer-ltm-kolkata-mumbai-bengaluru-6-to-11-years-231226016368
 - **Resume:** Supriya_Senior_QA_Resume
 - **How:** Naukri: Apply button (may redirect to the company site)
 - **Note to paste:**
 
 ```text
-Hi, I'm applying for the Quality Analyst role at Embarkgcc Services. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have tested payment flows end to end, including failures and refunds, and 5 payment gateway integrations. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+Hi, I'm applying for the QA Automation Playwright Engineer role at LTM. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
 ```
 
 </details>
 
-<details><summary><b>3. Senior Quality Analyst – Embarkgcc Services</b></summary>
+<details><summary><b>2. Pre-Validation, CSV &amp; AI Quality – Mareana</b></summary>
 
-- **Link:** https://www.naukri.com/job-listings-senior-quality-analyst-embark-services-private-limited-bangalore-rural-5-to-8-years-221226028321
-- **Resume:** Supriya_Senior_QA_Resume
-- **How:** Naukri: Apply button (may redirect to the company site)
-- **Note to paste:**
-
-```text
-Hi, I'm applying for the Senior Quality Analyst role at Embarkgcc Services. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have tested payment flows end to end, including failures and refunds, and 5 payment gateway integrations. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
-```
-
-</details>
-
-<details><summary><b>4. Data QA - Playwright Automation – Acuity Analytics</b></summary>
-
-- **Link:** https://www.naukri.com/job-listings-data-qa-playwright-automation-acuity-analytics-chennai-bengaluru-6-to-11-years-221226025222
-- **Resume:** Supriya_Senior_QA_Resume
-- **How:** Naukri: Apply button (may redirect to the company site)
-- **Note to paste:**
-
-```text
-Hi, I'm applying for the Data QA - Playwright Automation role at Acuity Analytics. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I use SQL for data validation and defect investigation. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
-```
-
-</details>
-
-<details><summary><b>5. Lead I - Software Testing – UST</b></summary>
-
-- **Link:** https://in.linkedin.com/jobs/view/lead-i-software-testing-at-ust-4503525431?position=13&pageNum=0&refId=25OAiFuhdsadTwtPiVciBQ%3D%3D&trackingId=4WK%2Fzs3AyqVJwXIIAlfK6g%3D%3D
-- **Resume:** Supriya_Senior_QA_Resume
-- **How:** LinkedIn: Easy Apply, or Apply on company site
-- **Note to paste:**
-
-```text
-Hi, I'm applying for the Lead I - Software Testing role at UST. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
-```
-
-</details>
-
-<details><summary><b>6. Test Engineer – Zeiss Pharmaceuticals</b></summary>
-
-- **Link:** https://www.naukri.com/job-listings-test-engineer-zeiss-pharmaceutical-s-bengaluru-4-to-7-years-221226501905
-- **Resume:** Supriya_Senior_QA_Resume
-- **How:** Naukri: Apply button (may redirect to the company site)
-- **Note to paste:**
-
-```text
-Hi, I'm applying for the Test Engineer role at Zeiss Pharmaceuticals. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I lead a 4-member QA team and work closely with product owners, BAs and developers. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
-```
-
-</details>
-
-<details><summary><b>7. llm testing ai testing, Python, Automation Testing, RAG – TAO Digital</b></summary>
-
-- **Link:** https://www.naukri.com/job-listings-llm-testing-ai-testing-python-automation-testing-rag-tao-digital-hyderabad-pune-bengaluru-5-to-14-years-221226030899
-- **Resume:** Supriya_Resume_Senior_QA_Payoneer (AI-testing version)
-- **How:** Naukri: Apply button (may redirect to the company site)
-- **Note to paste:**
-
-```text
-Hi, I'm applying for the llm testing ai testing, Python, Automation Testing, RAG role at TAO Digital. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
-```
-
-</details>
-
-<details><summary><b>8. Medical device testing – Idexcel</b></summary>
-
-- **Link:** https://www.naukri.com/job-listings-medical-device-testing-idexcel-bengaluru-5-to-8-years-221226025711
-- **Resume:** Supriya_Senior_QA_Resume
-- **How:** Naukri: Apply button (may redirect to the company site)
-- **Note to paste:**
-
-```text
-Hi, I'm applying for the Medical device testing role at Idexcel. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I lead a 4-member QA team and work closely with product owners, BAs and developers. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
-```
-
-</details>
-
-<details><summary><b>9. AI/ML Test Engineer – Deloitte</b></summary>
-
-- **Link:** https://in.linkedin.com/jobs/view/ai-ml-test-engineer-at-deloitte-4503540232?position=1&pageNum=0&refId=25OAiFuhdsadTwtPiVciBQ%3D%3D&trackingId=nabWCD4wZTdbyCZ7UZuu0Q%3D%3D
+- **Link:** https://in.linkedin.com/jobs/view/pre-validation-csv-ai-quality-at-mareana-4503570873?position=11&pageNum=0&refId=P28lkL4ddtrVrit8w%2BcvYg%3D%3D&trackingId=4xVnJQibf1MmInQ1%2BAbrKg%3D%3D
 - **Resume:** Supriya_Resume_Senior_QA_Payoneer (AI-testing version)
 - **How:** LinkedIn: Easy Apply, or Apply on company site
 - **Note to paste:**
 
 ```text
-Hi, I'm applying for the AI/ML Test Engineer role at Deloitte. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+Hi, I'm applying for the Pre-Validation, CSV & AI Quality role at Mareana. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I use SQL for data validation and defect investigation. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
 ```
 
 </details>
 
-<details><summary><b>10. Senior Analyst-GPP Business Analyst – MUFG</b></summary>
+<details><summary><b>3. Software QA Engineer – Agentic AI, LLM Testing &amp; Python Automation from 5+ Years – Cisco</b></summary>
 
-- **Link:** https://in.linkedin.com/jobs/view/senior-analyst-gpp-business-analyst-at-mufg-4503716604?position=18&pageNum=0&refId=M56WBI1ykuqQ0%2F%2BqlvTRew%3D%3D&trackingId=kJwJLDUGOoQ8ZOkHmm1IdQ%3D%3D
+- **Link:** https://in.linkedin.com/jobs/view/software-qa-engineer-%E2%80%93-agentic-ai-llm-testing-python-automation-from-5%2B-years-at-cisco-4505920846?position=1&pageNum=0&refId=P28lkL4ddtrVrit8w%2BcvYg%3D%3D&trackingId=xjQdfQOU8k46HEGkf8xm0g%3D%3D
+- **Resume:** Supriya_Resume_Senior_QA_Payoneer (AI-testing version)
+- **How:** LinkedIn: Easy Apply, or Apply on company site
+- **Note to paste:**
+
+```text
+Hi, I'm applying for the Software QA Engineer – Agentic AI, LLM Testing & Python Automation from 5+ Years role at Cisco. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+```
+
+</details>
+
+<details><summary><b>4. QA Lead – Ropay Limited Liability Partnership</b></summary>
+
+- **Link:** https://www.naukri.com/job-listings-qa-lead-ropay-limited-liability-partnership-bengaluru-5-to-7-years-231226014941
+- **Resume:** Supriya_Senior_QA_Resume
+- **How:** Naukri: Apply button (may redirect to the company site)
+- **Note to paste:**
+
+```text
+Hi, I'm applying for the QA Lead role at Ropay Limited Liability Partnership. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have tested payment flows end to end, including failures and refunds, and 5 payment gateway integrations. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+```
+
+</details>
+
+<details><summary><b>5. QE Engineer (SAP + Automation - Selenium/Playwright ) – BlackLine</b></summary>
+
+- **Link:** https://in.linkedin.com/jobs/view/qe-engineer-sap-%2B-automation-selenium-playwright-at-blackline-4502525151?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+- **Resume:** Supriya_Senior_QA_Resume
+- **How:** LinkedIn: Easy Apply, or Apply on company site
+- **Note to paste:**
+
+```text
+Hi, I'm applying for the QE Engineer (SAP + Automation - Selenium/Playwright ) role at BlackLine. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I use SQL for data validation and defect investigation. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+```
+
+</details>
+
+<details><summary><b>6. Software Test Engineer – Miles Education</b></summary>
+
+- **Link:** https://www.naukri.com/job-listings-software-test-engineer-miles-education-bengaluru-4-to-8-years-231226013127
+- **Resume:** Supriya_Senior_QA_Resume
+- **How:** Naukri: Apply button (may redirect to the company site)
+- **Note to paste:**
+
+```text
+Hi, I'm applying for the Software Test Engineer role at Miles Education. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+```
+
+</details>
+
+<details><summary><b>7. Qa Engineer(AI + Playwright) – Cognizant</b></summary>
+
+- **Link:** https://www.naukri.com/job-listings-qa-engineer-ai-playwright-cognizant-hyderabad-chennai-bengaluru-6-to-10-years-231226030813
+- **Resume:** Supriya_Resume_Senior_QA_Payoneer (AI-testing version)
+- **How:** Naukri: Apply button (may redirect to the company site)
+- **Note to paste:**
+
+```text
+Hi, I'm applying for the Qa Engineer(AI + Playwright) role at Cognizant. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I lead a 4-member QA team and work closely with product owners, BAs and developers. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+```
+
+</details>
+
+<details><summary><b>8. Quality Engineer-SAP Automation – IBM</b></summary>
+
+- **Link:** https://www.naukri.com/job-listings-quality-engineer-sap-automation-ibm-india-pvt-limited-bengaluru-6-to-7-years-231226912395
+- **Resume:** Supriya_Senior_QA_Resume
+- **How:** Naukri: Apply button (may redirect to the company site)
+- **Note to paste:**
+
+```text
+Hi, I'm applying for the Quality Engineer-SAP Automation role at IBM. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I tested SAP inventory, supplier and purchase-order workflows across 20+ stores. I lead a 4-member QA team and work closely with product owners, BAs and developers. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+```
+
+</details>
+
+<details><summary><b>9. Team Manager Quality Analyst Workday Testing – Sellcraft Global Solutions</b></summary>
+
+- **Link:** https://www.naukri.com/job-listings-team-manager-quality-analyst-workday-testing-sellcraft-global-solutions-bengaluru-6-to-10-years-231226011091
+- **Resume:** Supriya_Senior_QA_Resume
+- **How:** Naukri: Apply button (may redirect to the company site)
+- **Note to paste:**
+
+```text
+Hi, I'm applying for the Team Manager Quality Analyst Workday Testing role at Sellcraft Global Solutions. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I run UAT for policy, renewal and claims journeys before go-live. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+```
+
+</details>
+
+<details><summary><b>10. QA Engineer with experience in Workday Financials – UST</b></summary>
+
+- **Link:** https://www.feedbackai.live/careers/6b22a12519895ad89bb09c56?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+- **Resume:** Supriya_Senior_QA_Resume
+- **How:** Company or job-board page: Apply button
+- **Note to paste:**
+
+```text
+Hi, I'm applying for the QA Engineer with experience in Workday Financials role at UST. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+```
+
+</details>
+
+<details><summary><b>11. Senior QA Engineer - Java, Cucumber, Selenium, Playwright – Quest Global</b></summary>
+
+- **Link:** https://www.asaitech.in/jobs/careers-quest-global-com_P-125722/senior-qa-engineer-java-cucumber-selenium-playwright?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic
+- **Resume:** Supriya_Senior_QA_Resume
+- **How:** Company or job-board page: Apply button
+- **Note to paste:**
+
+```text
+Hi, I'm applying for the Senior QA Engineer - Java, Cucumber, Selenium, Playwright role at Quest Global. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I lead a 4-member QA team and work closely with product owners, BAs and developers. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+```
+
+</details>
+
+<details><summary><b>12. Healthcare Business Analyst – Qualitest</b></summary>
+
+- **Link:** https://www.naukri.com/job-listings-healthcare-business-analyst-qualitest-hyderabad-chennai-bengaluru-7-to-12-years-231226032333
+- **Resume:** Supriya_Resume_Business_Analyst
+- **How:** Naukri: Apply button (may redirect to the company site)
+- **Note to paste:**
+
+```text
+Hi, I'm applying for the Healthcare Business Analyst role at Qualitest. I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis. I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development. I run UAT for policy, renewal and claims journeys before go-live. I know insurance business rules well: policy purchase, renewal, claims, premiums, add-ons and discounts. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+```
+
+</details>
+
+<details><summary><b>13. IT Business Analyst II – Arista Networks</b></summary>
+
+- **Link:** https://in.linkedin.com/jobs/view/it-business-analyst-ii-at-arista-networks-4503868117?position=2&pageNum=0&refId=Zjc3i8BMXyrl%2FC7Lde66sQ%3D%3D&trackingId=5h2ckmjp3lKMz2nM5beunA%3D%3D
 - **Resume:** Supriya_Resume_Business_Analyst
 - **How:** LinkedIn: Easy Apply, or Apply on company site
 - **Note to paste:**
 
 ```text
-Hi, I'm applying for the Senior Analyst-GPP Business Analyst role at MUFG. I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis. I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development. I run UAT for policy, renewal and claims journeys before go-live. I have worked on payment flows end to end, including failures, refunds and 5 payment gateways. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+Hi, I'm applying for the IT Business Analyst II role at Arista Networks. I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis. I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development. I run UAT for policy, renewal and claims journeys before go-live. I use SQL to check data across systems. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
 ```
 
 </details>
 
-<details><summary><b>11. Business Analyst - SQL – Cerebra</b></summary>
+<details><summary><b>14. Retail Business Analyst – Job Delights</b></summary>
 
-- **Link:** https://www.naukri.com/job-listings-business-analyst-sql-cerebra-kochi-bhubaneswar-bengaluru-6-to-10-years-221226013974
+- **Link:** https://www.naukri.com/job-listings-retail-business-analyst-delights-bengaluru-3-to-8-years-231226029140
 - **Resume:** Supriya_Resume_Business_Analyst
 - **How:** Naukri: Apply button (may redirect to the company site)
 - **Note to paste:**
 
 ```text
-Hi, I'm applying for the Business Analyst - SQL role at Cerebra. I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis. I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development. I use SQL to check data across systems. I work daily with product owners, developers and UX in Agile sprints, and lead a 4-member team. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+Hi, I'm applying for the Retail Business Analyst role at Job Delights. I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis. I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development. I use SQL to check data across systems. I work daily with product owners, developers and UX in Agile sprints, and lead a 4-member team. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
 ```
 
 </details>
 
-<details><summary><b>12. Business Analyst at A FinTech Company – Talentzo Delhi</b></summary>
+<details><summary><b>15. Senior Business Analyst - Geneva Upgrades &amp; Reconversions – Millennium Consulting</b></summary>
 
-- **Link:** https://www.naukri.com/job-listings-business-analyst-at-a-fintech-company-talentzo-delhi-bengaluru-2-to-6-years-221226032347
+- **Link:** https://www.naukri.com/job-listings-senior-business-analyst-geneva-upgrades-reconversions-millennium-consulting-india-private-limited-bengaluru-2-to-6-years-231226930067
 - **Resume:** Supriya_Resume_Business_Analyst
 - **How:** Naukri: Apply button (may redirect to the company site)
 - **Note to paste:**
 
 ```text
-Hi, I'm applying for the Business Analyst at A FinTech Company role at Talentzo Delhi. I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis. I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development. I run UAT for policy, renewal and claims journeys before go-live. I have worked on payment flows end to end, including failures, refunds and 5 payment gateways. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+Hi, I'm applying for the Senior Business Analyst - Geneva Upgrades & Reconversions role at Millennium Consulting. I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis. I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development. I run UAT for policy, renewal and claims journeys before go-live. I use SQL to check data across systems. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
 ```
 
 </details>
 
-<sub>Checked 403 job posts today. Left out: not a QA or BA title: 231, automation-only title: 43, experience range: 42, excluded title: 14, score below minimum: 12, too old: 12, republishing site (often closed): 9, location: 5, no posting date: 2.</sub>
+<details><summary><b>16. Business Analyst – Cirruslabs</b></summary>
+
+- **Link:** https://www.naukri.com/job-listings-business-analyst-cirruslabs-hyderabad-pune-bengaluru-4-to-8-years-161226043017
+- **Resume:** Supriya_Resume_Business_Analyst
+- **How:** Naukri: Apply button (may redirect to the company site)
+- **Note to paste:**
+
+```text
+Hi, I'm applying for the Business Analyst role at Cirruslabs. I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis. I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development. I use SQL to check data across systems. I worked on SAP inventory, supplier and purchase-order workflows across 20+ stores. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+```
+
+</details>
+
+<details><summary><b>17. Business Analyst – Fidelity International</b></summary>
+
+- **Link:** https://www.naukri.com/job-listings-business-analyst-fil-india-business-and-research-services-private-limited-bengaluru-2-to-4-years-231226929504
+- **Resume:** Supriya_Resume_Business_Analyst
+- **How:** Naukri: Apply button (may redirect to the company site)
+- **Note to paste:**
+
+```text
+Hi, I'm applying for the Business Analyst role at Fidelity International. I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis. I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development. I use SQL to check data across systems. I worked on SAP inventory, supplier and purchase-order workflows across 20+ stores. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya
+```
+
+</details>
+
+<sub>Checked 409 job posts today. Left out: not a QA or BA title: 250, experience range: 35, automation-only title: 30, score below minimum: 16, too old: 10, excluded title: 9, location: 6, republishing site (often closed): 6, no posting date: 4.</sub>

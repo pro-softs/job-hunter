@@ -1,53 +1,41 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "jobs": [
   {
    "n": 1,
    "type": "QA",
-   "title": "AI QE Engineer - Senior Associate",
-   "company": "PwC Acceleration Center India",
-   "link": "https://in.linkedin.com/jobs/view/ai-qe-engineer-senior-associate-at-pwc-acceleration-center-india-4460410159?position=5&pageNum=0&refId=dzoWKDQTyMt6vSOHn3CAhQ%3D%3D&trackingId=tbp4%2FU0GHkpdPRvDH%2FL3Nw%3D%3D",
-   "score": 81,
-   "resume": "Supriya_Resume_Senior_QA_Payoneer (AI-testing version)",
-   "how": "LinkedIn: Easy Apply, or Apply on company site",
+   "title": "Delivery Lead-QA Lead",
+   "company": "Acuity Analytics",
+   "link": "https://www.naukri.com/job-listings-delivery-lead-qa-lead-acuity-knowledge-partners-bengaluru-6-to-8-years-241226503573",
+   "score": 91,
+   "resume": "Supriya_Senior_QA_Resume",
+   "how": "Naukri: Apply button (may redirect to the company site)",
    "email": "",
-   "note": "Hi, I'm applying for the AI QE Engineer - Senior Associate role at PwC Acceleration Center India. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+   "note": "Hi, I'm applying for the Delivery Lead-QA Lead role at Acuity Analytics. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I run UAT for policy, renewal and claims journeys before go-live. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
   },
   {
    "n": 2,
    "type": "QA",
-   "title": "Senior Specialist - SAP-AI QA (Bengaluru)",
-   "company": "Important Business",
-   "link": "https://www.shine.com/jobs/senior-specialist-sap-ai-qa-bengaluru/important-business/20450837?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "score": 74,
-   "resume": "Supriya_Resume_Senior_QA_Payoneer (AI-testing version)",
-   "how": "Company or job-board page: Apply button",
+   "title": "QA Engineer",
+   "company": "WisdomAI",
+   "link": "https://in.linkedin.com/jobs/view/qa-engineer-at-wisdomai-4495798807?position=19&pageNum=0&refId=makDLCihLAdUPKK%2Flc%2B%2B0g%3D%3D&trackingId=VmJt6iIgynV59Xm5q4YKmQ%3D%3D",
+   "score": 73,
+   "resume": "Supriya_Senior_QA_Resume",
+   "how": "LinkedIn: Easy Apply, or Apply on company site",
    "email": "",
-   "note": "Hi, I'm applying for the Senior Specialist - SAP-AI QA (Bengaluru) role at Important Business. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I tested SAP inventory, supplier and purchase-order workflows across 20+ stores. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+   "note": "Hi, I'm applying for the QA Engineer role at WisdomAI. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
   },
   {
    "n": 3,
    "type": "QA",
-   "title": "Test Manager",
-   "company": "Unisys",
-   "link": "https://in.linkedin.com/jobs/view/test-manager-at-unisys-4506350939?position=20&pageNum=0&refId=KcBw2x7YpeILt%2FZLe0AJrw%3D%3D&trackingId=%2FCLbc2Is%2FD7xVpCWUVHLmg%3D%3D",
-   "score": 58,
+   "title": "Senior Associate-QA",
+   "company": "Acuity Analytics",
+   "link": "https://www.naukri.com/job-listings-senior-associate-qa-acuity-knowledge-partners-bengaluru-4-to-7-years-241226503572",
+   "score": 73,
    "resume": "Supriya_Senior_QA_Resume",
-   "how": "LinkedIn: Easy Apply, or Apply on company site",
-   "email": "GlobalRecruiting@unisys.com",
-   "note": "Hi, I'm applying for the Test Manager role at Unisys. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I run UAT for policy, renewal and claims journeys before go-live. I tested SAP inventory, supplier and purchase-order workflows across 20+ stores. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
-  },
-  {
-   "n": 4,
-   "type": "BA",
-   "title": "Business Analyst",
-   "company": "Inwizards Software Technology",
-   "link": "https://in.linkedin.com/jobs/view/business-analyst-at-inwizards-software-technology-4499135117?position=1&pageNum=0&refId=tkfps4SDxNF78sdwgv4rbQ%3D%3D&trackingId=CXXN8Fd0lzca%2Fhrz6Hjnuw%3D%3D",
-   "score": 82,
-   "resume": "Supriya_Resume_Business_Analyst",
-   "how": "LinkedIn: Easy Apply, or Apply on company site",
+   "how": "Naukri: Apply button (may redirect to the company site)",
    "email": "",
-   "note": "Hi, I'm applying for the Business Analyst role at Inwizards Software Technology. I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis. I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development. I run UAT for policy, renewal and claims journeys before go-live. I use SQL to check data across systems. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+   "note": "Hi, I'm applying for the Senior Associate-QA role at Acuity Analytics. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I run UAT for policy, renewal and claims journeys before go-live. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
   }
  ]
 }

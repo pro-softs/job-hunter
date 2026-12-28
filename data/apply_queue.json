@@ -1,41 +1,17 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "jobs": [
   {
    "n": 1,
-   "type": "QA",
-   "title": "Delivery Lead-QA Lead",
-   "company": "Acuity Analytics",
-   "link": "https://www.naukri.com/job-listings-delivery-lead-qa-lead-acuity-knowledge-partners-bengaluru-6-to-8-years-241226503573",
-   "score": 91,
-   "resume": "Supriya_Senior_QA_Resume",
-   "how": "Naukri: Apply button (may redirect to the company site)",
-   "email": "",
-   "note": "Hi, I'm applying for the Delivery Lead-QA Lead role at Acuity Analytics. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I run UAT for policy, renewal and claims journeys before go-live. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
-  },
-  {
-   "n": 2,
-   "type": "QA",
-   "title": "QA Engineer",
-   "company": "WisdomAI",
-   "link": "https://in.linkedin.com/jobs/view/qa-engineer-at-wisdomai-4495798807?position=19&pageNum=0&refId=makDLCihLAdUPKK%2Flc%2B%2B0g%3D%3D&trackingId=VmJt6iIgynV59Xm5q4YKmQ%3D%3D",
-   "score": 73,
-   "resume": "Supriya_Senior_QA_Resume",
+   "type": "BA",
+   "title": "Migration Business Analyst",
+   "company": "Recro",
+   "link": "https://in.linkedin.com/jobs/view/migration-business-analyst-at-recro-4505282527?position=16&pageNum=0&refId=nGIcebVESDPrLx8v%2Fzo1Ew%3D%3D&trackingId=LbpJ%2FZpCucenwLkvehewBw%3D%3D",
+   "score": 60,
+   "resume": "Supriya_Resume_Business_Analyst",
    "how": "LinkedIn: Easy Apply, or Apply on company site",
    "email": "",
-   "note": "Hi, I'm applying for the QA Engineer role at WisdomAI. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
-  },
-  {
-   "n": 3,
-   "type": "QA",
-   "title": "Senior Associate-QA",
-   "company": "Acuity Analytics",
-   "link": "https://www.naukri.com/job-listings-senior-associate-qa-acuity-knowledge-partners-bengaluru-4-to-7-years-241226503572",
-   "score": 73,
-   "resume": "Supriya_Senior_QA_Resume",
-   "how": "Naukri: Apply button (may redirect to the company site)",
-   "email": "",
-   "note": "Hi, I'm applying for the Senior Associate-QA role at Acuity Analytics. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I run UAT for policy, renewal and claims journeys before go-live. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+   "note": "Hi, I'm applying for the Migration Business Analyst role at Recro. I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis. I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development. I run UAT for policy, renewal and claims journeys before go-live. I use SQL to check data across systems. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
   }
  ]
 }

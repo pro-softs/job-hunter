@@ -1,17 +1,149 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "jobs": [
   {
    "n": 1,
+   "type": "QA",
+   "title": "Quality Assurance Engineer (Forward Deployed / Agentic AI) - L3",
+   "company": "Sutherland",
+   "link": "https://www.naukri.com/job-listings-quality-assurance-engineer-forward-deployed-agentic-ai-l3-sutherland-global-services-inc-bengaluru-5-to-10-years-281226503317",
+   "score": 100,
+   "resume": "Supriya_Resume_Senior_QA_Payoneer (AI-testing version)",
+   "how": "Naukri: Apply button (may redirect to the company site)",
+   "email": "",
+   "note": "Hi, I'm applying for the Quality Assurance Engineer (Forward Deployed / Agentic AI) - L3 role at Sutherland. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+  },
+  {
+   "n": 2,
+   "type": "QA",
+   "title": "QA Engineer - Insurance",
+   "company": "Apptad",
+   "link": "https://www.naukri.com/job-listings-qa-engineer-insurance-apptad-pune-chennai-bengaluru-5-to-9-years-281226012610",
+   "score": 96,
+   "resume": "Supriya_Senior_QA_Resume",
+   "how": "Naukri: Apply button (may redirect to the company site)",
+   "email": "",
+   "note": "Hi, I'm applying for the QA Engineer - Insurance role at Apptad. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have 3+ years on a digital vehicle insurance platform covering policy purchase, renewal and claims. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+  },
+  {
+   "n": 3,
+   "type": "QA",
+   "title": "Qa Engineer",
+   "company": "Apptad",
+   "link": "https://www.naukri.com/job-listings-qa-engineer-apptad-pune-chennai-bengaluru-5-to-7-years-281226015550",
+   "score": 94,
+   "resume": "Supriya_Senior_QA_Resume",
+   "how": "Naukri: Apply button (may redirect to the company site)",
+   "email": "",
+   "note": "Hi, I'm applying for the Qa Engineer role at Apptad. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have 3+ years on a digital vehicle insurance platform covering policy purchase, renewal and claims. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+  },
+  {
+   "n": 4,
+   "type": "QA",
+   "title": "Principal Software Engineer - ISU Tester",
+   "company": "Esyasoft",
+   "link": "https://www.naukri.com/job-listings-principal-software-engineer-isu-tester-esyasoft-bengaluru-5-to-8-years-281226503669",
+   "score": 88,
+   "resume": "Supriya_Senior_QA_Resume",
+   "how": "Naukri: Apply button (may redirect to the company site)",
+   "email": "",
+   "note": "Hi, I'm applying for the Principal Software Engineer - ISU Tester role at Esyasoft. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I run UAT for policy, renewal and claims journeys before go-live. I tested SAP inventory, supplier and purchase-order workflows across 20+ stores. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+  },
+  {
+   "n": 5,
+   "type": "QA",
+   "title": "QA Engineer - Insuranc",
+   "company": "Apptad",
+   "link": "https://www.naukri.com/job-listings-qa-engineer-insuranc-apptad-pune-chennai-bengaluru-5-to-7-years-281226012356",
+   "score": 88,
+   "resume": "Supriya_Senior_QA_Resume",
+   "how": "Naukri: Apply button (may redirect to the company site)",
+   "email": "",
+   "note": "Hi, I'm applying for the QA Engineer - Insuranc role at Apptad. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have 3+ years on a digital vehicle insurance platform covering policy purchase, renewal and claims. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+  },
+  {
+   "n": 6,
+   "type": "QA",
+   "title": "Principal Software Engineer - Test",
+   "company": "Esyasoft",
+   "link": "https://www.naukri.com/job-listings-principal-software-engineer-test-esyasoft-bengaluru-5-to-7-years-281226503670",
+   "score": 87,
+   "resume": "Supriya_Senior_QA_Resume",
+   "how": "Naukri: Apply button (may redirect to the company site)",
+   "email": "",
+   "note": "Hi, I'm applying for the Principal Software Engineer - Test role at Esyasoft. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I use SQL for data validation and defect investigation. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+  },
+  {
+   "n": 7,
+   "type": "QA",
+   "title": "QA Lead – Automation",
+   "company": "Leadrat Real Estate CRM - Dubai | India",
+   "link": "https://in.linkedin.com/jobs/view/qa-lead-%E2%80%93-automation-at-leadrat-real-estate-crm-dubai-india-4505579799?position=2&pageNum=0&refId=4PA7r19inyX46lWEyFMnOg%3D%3D&trackingId=ZKyyLSdUPwh24ySQpjx2gg%3D%3D",
+   "score": 84,
+   "resume": "Supriya_Senior_QA_Resume",
+   "how": "LinkedIn: Easy Apply, or Apply on company site",
+   "email": "",
+   "note": "Hi, I'm applying for the QA Lead – Automation role at Leadrat Real Estate CRM - Dubai | India. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+  },
+  {
+   "n": 8,
+   "type": "QA",
+   "title": "TOP MNC Hiring For Workday / Work Soft Testing- 5-15Yrs - PAN India",
+   "company": "Connexial Digital Technology",
+   "link": "https://www.naukri.com/job-listings-top-mnc-hiring-for-workday-work-soft-testing-5-15yrs-pan-india-connexial-digital-technology-bangalore-chennai-pan-india-pune-hyderabad-5-to-10-years-010626008738",
+   "score": 80,
+   "resume": "Supriya_Senior_QA_Resume",
+   "how": "Naukri: Apply button (may redirect to the company site)",
+   "email": "",
+   "note": "Hi, I'm applying for the TOP MNC Hiring For Workday / Work Soft Testing- 5-15Yrs - PAN India role at Connexial Digital Technology. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have tested payment flows end to end, including failures and refunds, and 5 payment gateway integrations. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+  },
+  {
+   "n": 9,
+   "type": "QA",
+   "title": "Interesting Opportunity For QA professionals !!!!",
+   "company": "Manpowergroup Services India",
+   "link": "https://www.naukri.com/job-listings-interesting-opportunity-for-qa-professionals-manpowergroup-services-india-bengaluru-5-to-7-years-281226009741",
+   "score": 62,
+   "resume": "Supriya_Senior_QA_Resume",
+   "how": "Naukri: Apply button (may redirect to the company site)",
+   "email": "",
+   "note": "Hi, I'm applying for the Interesting Opportunity For QA professionals !!!! role at Manpowergroup Services India. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have tested payment flows end to end, including failures and refunds, and 5 payment gateway integrations. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+  },
+  {
+   "n": 10,
+   "type": "QA",
+   "title": "Quality Assurance Lead",
+   "company": "Tricon Infotech",
+   "link": "https://in.linkedin.com/jobs/view/quality-assurance-lead-at-tricon-infotech-4505028500?position=1&pageNum=0&refId=4PA7r19inyX46lWEyFMnOg%3D%3D&trackingId=5kaKNWYV0zhRGbaKRdrWhg%3D%3D",
+   "score": 57,
+   "resume": "Supriya_Senior_QA_Resume",
+   "how": "LinkedIn: Easy Apply, or Apply on company site",
+   "email": "",
+   "note": "Hi, I'm applying for the Quality Assurance Lead role at Tricon Infotech. I am a Senior QA Engineer with 7+ years testing FinTech (insurance and payments), SAP inventory and e-commerce products. I use Claude (AI) daily for test design, test data and failure triage, and review its output against the requirements. I built and maintain a Playwright (JavaScript) regression suite using the Page Object Model. I test REST APIs in Postman (20+ endpoints for policy, claims and payments). I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+  },
+  {
+   "n": 11,
    "type": "BA",
-   "title": "Migration Business Analyst",
-   "company": "Recro",
-   "link": "https://in.linkedin.com/jobs/view/migration-business-analyst-at-recro-4505282527?position=16&pageNum=0&refId=nGIcebVESDPrLx8v%2Fzo1Ew%3D%3D&trackingId=LbpJ%2FZpCucenwLkvehewBw%3D%3D",
-   "score": 60,
+   "title": "Business Functional Analyst",
+   "company": "NTT DATA, Inc.",
+   "link": "https://www.naukri.com/job-listings-business-functional-analyst-ntt-data-inc-gurugram-bengaluru-5-to-10-years-281226019902",
+   "score": 67,
+   "resume": "Supriya_Resume_Business_Analyst",
+   "how": "Naukri: Apply button (may redirect to the company site)",
+   "email": "",
+   "note": "Hi, I'm applying for the Business Functional Analyst role at NTT DATA, Inc.. I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis. I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development. I run UAT for policy, renewal and claims journeys before go-live. I have worked on payment flows end to end, including failures, refunds and 5 payment gateways. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+  },
+  {
+   "n": 12,
+   "type": "BA",
+   "title": "Lead Business Analyst - Technical [T500-31091]",
+   "company": "Ferguson India",
+   "link": "https://in.linkedin.com/jobs/view/lead-business-analyst-technical-t500-31091-at-ferguson-india-4506814452?position=3&pageNum=0&refId=yW53AHLHKNcxkfRQobGdjA%3D%3D&trackingId=uDsFZDNOvJQf3Ulhum4JBw%3D%3D",
+   "score": 58,
    "resume": "Supriya_Resume_Business_Analyst",
    "how": "LinkedIn: Easy Apply, or Apply on company site",
    "email": "",
-   "note": "Hi, I'm applying for the Migration Business Analyst role at Recro. I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis. I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development. I run UAT for policy, renewal and claims journeys before go-live. I use SQL to check data across systems. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
+   "note": "Hi, I'm applying for the Lead Business Analyst - Technical [T500-31091] role at Ferguson India. I have 7+ years in IT across insurance, payments, SAP inventory and e-commerce, from a QA and UAT background, and I am moving into business analysis. I review user stories and acceptance criteria every sprint and flag gaps and unclear business rules before development. I know insurance business rules well: policy purchase, renewal, claims, premiums, add-ons and discounts. I use SQL to check data across systems. I have resigned and can join immediately; my last working day is 24 December 2026. My resume is attached, and I'd be glad to talk. Thanks, Supriya"
   }
  ]
 }
